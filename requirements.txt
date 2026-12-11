@@ -1,0 +1,9 @@
+# Python dependencies for Job & Internship Finder
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+lxml>=5.3.0
+PyYAML>=6.0.2
+python-dateutil>=2.9.0.post0
+rapidfuzz>=3.9.0
+python-dotenv>=1.0.1
+pytest>=8.3.3
