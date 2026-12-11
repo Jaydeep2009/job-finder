@@ -1,3 +1,14 @@
 {
-  "runs": []
+  "runs": [
+    {
+      "timestamp_ist": "2026-12-11T22:37:44.552437+05:30",
+      "raw_scraped": 9514,
+      "unseen_after_dedup": 7406,
+      "pre_eligible": 163,
+      "final_sent": 38,
+      "sources_count": 11,
+      "duration_seconds": 646.0,
+      "duration_str": "10m 46s"
+    }
+  ]
 }
