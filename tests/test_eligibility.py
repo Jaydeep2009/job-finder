@@ -90,3 +90,51 @@ def test_2027_batch_and_location_eligibility():
     )
     ok_avp, _ = is_eligible(avp_role, profile)
     assert not ok_avp
+
+    generic_experienced = JobListing(
+        title="Software Engineer - Java",
+        company="Cisco",
+        url="https://example.com/8",
+        source="Workday",
+        location="Bengaluru, India",
+        description="Build scalable microservices in Java and Spring Boot for enterprise networking.",
+        job_type=JobType.JOB,
+    )
+    ok_generic, _ = is_eligible(generic_experienced, profile)
+    assert not ok_generic
+
+    batch_2026_slash = JobListing(
+        title="Software Engineer - Campus",
+        company="Acme",
+        url="https://example.com/9",
+        source="Unstop",
+        location="Pune, India",
+        description="Open for 2025/2026 passout batch freshers only.",
+        job_type=JobType.JOB,
+    )
+    ok_2026, _ = is_eligible(batch_2026_slash, profile)
+    assert not ok_2026
+
+    exp_1_plus = JobListing(
+        title="Junior Software Developer",
+        company="Startup",
+        url="https://example.com/10",
+        source="LinkedIn",
+        location="Pune, India",
+        description="Fresher / Junior welcome, must have 1+ years of full-time experience in Java.",
+        job_type=JobType.JOB,
+    )
+    ok_1plus, _ = is_eligible(exp_1_plus, profile)
+    assert not ok_1plus
+
+    batch_2027_newgrad = JobListing(
+        title="Software Engineer - University Graduate 2027",
+        company="Adobe",
+        url="https://example.com/11",
+        source="Workday",
+        location="Noida, India",
+        description="Hiring 2027 batch B.E./B.Tech graduates skilled in Java, DSA, and REST APIs.",
+        job_type=JobType.JOB,
+    )
+    ok_2027, _ = is_eligible(batch_2027_newgrad, profile)
+    assert ok_2027

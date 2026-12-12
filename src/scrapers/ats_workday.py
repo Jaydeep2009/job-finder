@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 class WorkdayScraper(BaseScraper):
     name = "workday"
 
-    SEARCH_TERMS = ["Software", "Intern", "Graduate", "Java", "Developer", "Engineer"]
+    SEARCH_TERMS = ["Intern", "Graduate", "University", "2027", "Campus", "Trainee"]
 
     def scrape(self, settings: dict[str, Any]) -> list[JobListing]:
         boards = settings["companies"].get("workday_boards", [])
