@@ -21,6 +21,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-job-finder-main
+  cancel-in-progress: false
+
 jobs:
   scrape-and-notify:
     runs-on: ubuntu-latest
@@ -72,7 +76,18 @@ jobs:
           git add data/seen_jobs.json data/run_history.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update seen jobs & run history [skip ci]"
-            git push
+            pushed=false
+            for i in 1 2 3; do
+              if git pull --rebase -X theirs origin main && git push; then
+                pushed=true
+                break
+              fi
+              echo "Push attempt $i failed; retrying..."
+              sleep 3
+            done
+            if [ "$pushed" != "true" ]; then
+              exit 1
+            fi
           else
             echo "No new seen_jobs changes to commit."
           fi
