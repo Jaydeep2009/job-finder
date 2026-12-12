@@ -45,6 +45,21 @@ def _format_duration(seconds: float) -> str:
     return f"{mins}m {secs}s"
 
 
+def _already_ran_scheduled_today(now_ist: datetime) -> bool:
+    history_path = DATA_DIR / "run_history.json"
+    if not history_path.exists():
+        return False
+    try:
+        data = json.loads(history_path.read_text(encoding="utf-8"))
+        today_str = now_ist.strftime("%Y-%m-%d")
+        for run in data.get("runs", []):
+            if run.get("event") == "schedule" and run.get("date_ist") == today_str:
+                return True
+    except Exception:
+        return False
+    return False
+
+
 def _save_run_history(stats: dict[str, Any]) -> None:
     history_path = DATA_DIR / "run_history.json"
     data = {"runs": []}
@@ -57,7 +72,14 @@ def _save_run_history(stats: dict[str, Any]) -> None:
     history_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
 
-def run_pipeline(quick: bool = False, dry_run: bool = False, min_minutes_override: float | None = None) -> int:
+def run_pipeline(
+    quick: bool = False,
+    dry_run: bool = False,
+    min_minutes_override: float | None = None,
+    skip_if_scheduled_today: bool = False,
+) -> int:
+    import os
+
     settings = load_settings()
     profile = settings["profile"]
     companies_cfg = settings["companies"]
@@ -66,11 +88,16 @@ def run_pipeline(quick: bool = False, dry_run: bool = False, min_minutes_overrid
     if dry_run:
         env["dry_run"] = True
 
+    start_dt_ist = datetime.now(IST)
+    gh_event = os.getenv("GITHUB_EVENT_NAME", "local")
+    if skip_if_scheduled_today and gh_event == "schedule" and _already_ran_scheduled_today(start_dt_ist):
+        logger.info("Scheduled digest already ran and succeeded today (%s IST); skipping backup cron.", start_dt_ist.strftime("%Y-%m-%d"))
+        return 0
+
     min_scrape_mins = 0.0 if quick else (min_minutes_override if min_minutes_override is not None else env["min_scrape_minutes"])
     max_scrape_mins = 5.0 if quick else env["max_scrape_minutes"]
 
     start_ts = time.monotonic()
-    start_dt_ist = datetime.now(IST)
     # Expected email delivery time used to ensure no deadline expires before Jaydeep receives the email
     expected_send_ist = start_dt_ist + timedelta(minutes=max(min_scrape_mins, 1.0))
 
@@ -242,8 +269,11 @@ def run_pipeline(quick: bool = False, dry_run: bool = False, min_minutes_overrid
     final_jobs = enrich_top_listings_with_llm(final_jobs, env, max_items=20)
 
     total_secs = time.monotonic() - start_ts
+    now_done_ist = datetime.now(IST)
     stats = {
-        "timestamp_ist": datetime.now(IST).isoformat(),
+        "event": gh_event,
+        "date_ist": now_done_ist.strftime("%Y-%m-%d"),
+        "timestamp_ist": now_done_ist.isoformat(),
         "raw_scraped": len(raw_listings),
         "unseen_after_dedup": len(unseen_listings),
         "pre_eligible": len(pre_eligible),
@@ -271,8 +301,14 @@ def main() -> int:
     parser.add_argument("--quick", action="store_true", help="Skip 30-40 min pacing window for fast local testing")
     parser.add_argument("--dry-run", action="store_true", help="Write preview_email.html without sending email or updating seen_jobs.json")
     parser.add_argument("--min-minutes", type=float, default=None, help="Override minimum scrape duration in minutes")
+    parser.add_argument("--skip-if-scheduled-today", action="store_true", help="Exit cleanly if a scheduled run already succeeded today (IST)")
     args = parser.parse_args()
-    return run_pipeline(quick=args.quick, dry_run=args.dry_run, min_minutes_override=args.min_minutes)
+    return run_pipeline(
+        quick=args.quick,
+        dry_run=args.dry_run,
+        min_minutes_override=args.min_minutes,
+        skip_if_scheduled_today=args.skip_if_scheduled_today,
+    )
 
 
 if __name__ == "__main__":

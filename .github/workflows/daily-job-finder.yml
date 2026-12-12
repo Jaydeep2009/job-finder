@@ -2,9 +2,11 @@ name: Daily 7 AM IST Job & Internship Finder
 
 on:
   schedule:
-    # 00:45 UTC = 06:15 AM IST. With ~35-40 mins of thorough multi-platform scraping,
-    # the verified digest email lands in jaysgaikwad123@gmail.com right around 7:00 AM IST.
-    - cron: "45 0 * * *"
+    # Off-peak minutes avoid GitHub Actions' :00/:15/:30/:45 cron queue spikes.
+    # Primary: 00:37 UTC = 06:07 AM IST (finishes ~6:45-6:55 AM IST)
+    # Backup:  01:13 UTC = 06:43 AM IST (runs only if primary cron was dropped by GitHub)
+    - cron: "37 0 * * *"
+    - cron: "13 1 * * *"
   workflow_dispatch:
     inputs:
       quick_test:
@@ -60,7 +62,7 @@ jobs:
           if [ "${{ github.event.inputs.quick_test }}" = "true" ]; then
             python -m src.main --quick
           else
-            python -m src.main
+            python -m src.main --skip-if-scheduled-today
           fi
 
       - name: Commit updated deduplication history
