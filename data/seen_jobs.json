@@ -394,6 +394,41 @@
       "title": "AI Platform Engineer",
       "company": "Supabase",
       "sent_at": "2026-12-13T13:02:00.898590+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-medinex-workforce-4500564536": {
+      "title": "Full Stack Developer Intern",
+      "company": "MediNex Workforce",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4499157356": {
+      "title": "Associate Software Engineer",
+      "company": "TalentRabbit",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineering-intern-backend-frontend-mobile-edge-ai-at-domesly-4496447437": {
+      "title": "Software Engineering Intern (Backend, Frontend, Mobile & Edge AI)",
+      "company": "Domesly",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/technology-analyst-trainee-apprentice-at-fiserv-4500562647": {
+      "title": "Technology Analyst Trainee (Apprentice)",
+      "company": "Fiserv",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4499544993": {
+      "title": "AI & Cloud Engineering Intern",
+      "company": "SYplat Labs Private Limited",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/apprentice-technology-at-target-in-india-4497424524": {
+      "title": "Apprentice - Technology",
+      "company": "Target in India",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-builtbygsv-4498090356": {
+      "title": "Full Stack Developer Intern",
+      "company": "BuiltbyGSV",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
     }
   },
   "seen_fingerprints": {
@@ -791,6 +826,41 @@
       "company_norm": "supabase",
       "title_norm": "ai platform engineer",
       "sent_at": "2026-12-13T13:02:00.898590+00:00"
+    },
+    "34af21587c10995c03a06f41": {
+      "company_norm": "medinex workforce",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "d00fff1d9170a1b6f4c108a2": {
+      "company_norm": "talentrabbit",
+      "title_norm": "associate engineer",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "d9dd6ebe356418083d0275dc": {
+      "company_norm": "domesly",
+      "title_norm": "engineering intern backend frontend mobile edge ai",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "08c102b4e2c03626fc306d10": {
+      "company_norm": "fiserv",
+      "title_norm": "technology analyst trainee apprentice",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "de4cde02fd0308761967c11d": {
+      "company_norm": "syplat labs",
+      "title_norm": "ai cloud engineering intern",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "b8efe0c73495d57cadbc9e93": {
+      "company_norm": "target in",
+      "title_norm": "apprentice technology",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "804bddec763fd17518bd057d": {
+      "company_norm": "builtbygsv",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-13T14:21:58.802672+00:00"
     }
   }
 }
