@@ -120,7 +120,7 @@ def render_email_html(
       {section("🚀 Internship + PPO (Focus: 7+ LPA PPO)", ppo_jobs)}
       {section("💼 Full-Time Jobs (7+ LPA / Top Tier)", fte_jobs)}
       {section("🎓 Internships (₹15,000+/month)", intern_jobs)}
-      {section("🔍 Naukri, Indeed & Glassdoor Openings", board_jobs)}
+      {section("🔍 Naukri, Indeed &amp; Glassdoor Openings", board_jobs)}
       <p style="margin-top:26px;font-size:12px;color:#6b7280;text-align:center;">
         All links verified active prior to delivery &bull; Duplicates filtered automatically &bull; Job Finder Workflow
       </p>
