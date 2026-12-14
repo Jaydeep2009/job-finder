@@ -3,6 +3,21 @@
     {
       "event": "workflow_dispatch",
       "date_ist": "2026-12-14",
+      "timestamp_ist": "2026-12-14T13:39:11.342865+05:30",
+      "raw_scraped": 11942,
+      "unseen_after_dedup": 8610,
+      "pre_eligible": 195,
+      "final_sent": 60,
+      "high_conf_80_plus": 21,
+      "targets_met": true,
+      "waves_run": 2,
+      "sources_count": 12,
+      "duration_seconds": 1211.6,
+      "duration_str": "20m 11s"
+    },
+    {
+      "event": "workflow_dispatch",
+      "date_ist": "2026-12-14",
       "timestamp_ist": "2026-12-14T06:47:32.777794+05:30",
       "raw_scraped": 9389,
       "unseen_after_dedup": 7228,
