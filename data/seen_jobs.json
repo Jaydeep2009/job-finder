@@ -429,6 +429,26 @@
       "title": "Full Stack Developer Intern",
       "company": "BuiltbyGSV",
       "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/fresher-golang-developer-at-router-architects-4499836526": {
+      "title": "Fresher -Golang Developer",
+      "company": "Router Architects",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
+    },
+    "https://internshala.com/job/detail/fresher-remote-full-stack-developer-job-at-livehint1797174190": {
+      "title": "Full Stack Developer",
+      "company": "LiveHint",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/mtx-campus-drive-junior-associate-consultant-nriit-guntur-at-mtx-group-4500144216": {
+      "title": "MTX Campus Drive - Junior Associate Consultant (NRIIT, Guntur)",
+      "company": "MTX Group",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/sde-%2B-instructor-mtech-students-only-internship-in-bangalore-at-bosscoder-academy-4499480193": {
+      "title": "SDE + Instructor (MTech Students Only) Internship in Bangalore",
+      "company": "Bosscoder Academy",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
     }
   },
   "seen_fingerprints": {
@@ -861,6 +881,26 @@
       "company_norm": "builtbygsv",
       "title_norm": "full stack developer intern",
       "sent_at": "2026-12-13T14:21:58.802672+00:00"
+    },
+    "01a4c134f10023f057aefa34": {
+      "company_norm": "router architects",
+      "title_norm": "fresher golang developer",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
+    },
+    "11d08d1f19a39253c0f43a20": {
+      "company_norm": "livehint",
+      "title_norm": "full stack developer",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
+    },
+    "3f65fa1a6a2b2b9a65a84e60": {
+      "company_norm": "mtx group",
+      "title_norm": "mtx campus drive junior associate consultant nriit guntur",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
+    },
+    "60e9b095a11b3935ea98427e": {
+      "company_norm": "bosscoder academy",
+      "title_norm": "sde instructor mtech students only internship in bangalore",
+      "sent_at": "2026-12-14T01:17:33.394782+00:00"
     }
   }
 }
