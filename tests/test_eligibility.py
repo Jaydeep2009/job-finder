@@ -138,3 +138,17 @@ def test_2027_batch_and_location_eligibility():
     )
     ok_2027, _ = is_eligible(batch_2027_newgrad, profile)
     assert ok_2027
+
+    # LinkedIn short card snippet passes pre-filter so LinkVerifier can fetch full JD,
+    # then gets strictly checked post-enrichment
+    short_card = JobListing(
+        title="Software Engineer",
+        company="Flipkart",
+        url="https://in.linkedin.com/jobs/view/123",
+        source="LinkedIn",
+        location="Bengaluru, India",
+        description="Software Engineer at Flipkart (Bengaluru, India)",
+        job_type=JobType.JOB,
+    )
+    assert is_eligible(short_card, profile, is_pre_filter=True)[0]
+    assert not is_eligible(short_card, profile, is_pre_filter=False)[0]

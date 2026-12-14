@@ -19,20 +19,51 @@ class LinkedInGuestScraper(BaseScraper):
 
     BASE_URL = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
 
-    def scrape(self, settings: dict[str, Any]) -> list[JobListing]:
-        queries = settings["profile"].get("search_queries", [])
+    EXTRA_QUERIES = [
+        "Software Engineer Fresher Pune",
+        "Software Engineer Fresher Bengaluru",
+        "Software Engineer Fresher Hyderabad",
+        "Software Engineer Fresher Noida",
+        "Java Developer Fresher India",
+        "Spring Boot Developer India",
+        "Backend Developer Fresher India",
+        "Full Stack Developer Fresher India",
+        "React Developer Intern India",
+        "Node.js Developer Intern India",
+        "Android Developer Intern India",
+        "Python Developer Intern India",
+        "Graduate Engineer Trainee IT India",
+        "Software Trainee 2027 India",
+        "AI Engineer Intern India",
+        "Remote Software Developer Intern India",
+    ]
+
+    def scrape(self, settings: dict[str, Any], wave: int = 1) -> list[JobListing]:
+        base_queries = settings["profile"].get("search_queries", [])
+        if wave == 1:
+            queries = base_queries
+            starts = (0,)
+            time_filter = "r604800"  # Past week
+        elif wave == 2:
+            queries = self.EXTRA_QUERIES + base_queries[:6]
+            starts = (25, 50)
+            time_filter = "r1209600"  # Past 2 weeks
+        else:
+            queries = base_queries + self.EXTRA_QUERIES
+            starts = (0, 25, 50, 75)
+            time_filter = "r2592000"  # Past 30 days
+
         results: list[JobListing] = []
         seen_urls: set[str] = set()
 
-        # Check both India & Remote-India queries (last 7 days: r604800)
         for query in queries:
             for location, f_wt in [("India", ""), ("India", "2")]:  # 2 = Remote
-                for start in (0, 25):
+                for start in starts:
                     try:
                         params = {
                             "keywords": query,
                             "location": location,
-                            "f_TPR": "r604800",  # Past week
+                            "f_TPR": time_filter,
                             "start": start,
                         }
                         if f_wt:
@@ -98,5 +129,5 @@ class LinkedInGuestScraper(BaseScraper):
                         logger.debug("LinkedIn guest error for '%s': %s", query, exc)
                     self.polite_sleep(1.5)
 
-        logger.info("LinkedIn Guest collected %d raw listings", len(results))
+        logger.info("LinkedIn Guest (wave %d) collected %d raw listings", wave, len(results))
         return results

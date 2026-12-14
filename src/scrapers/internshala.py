@@ -36,19 +36,58 @@ class InternshalaScraper(BaseScraper):
         "https://internshala.com/jobs/full-stack-development-jobs/",
     ]
 
-    def scrape(self, settings: dict[str, Any]) -> list[JobListing]:
+    EXTRA_INTERNSHIP_URLS = [
+        "https://internshala.com/internships/python-django-internship/",
+        "https://internshala.com/internships/node-js-development-internship/",
+        "https://internshala.com/internships/react-internship/",
+        "https://internshala.com/internships/web-development-internship/",
+        "https://internshala.com/internships/mobile-app-development-internship/",
+        "https://internshala.com/internships/artificial-intelligence-ai-internship/",
+    ]
+
+    EXTRA_JOB_URLS = [
+        "https://internshala.com/jobs/fresher-jobs/",
+        "https://internshala.com/jobs/python-jobs/",
+        "https://internshala.com/jobs/react-jobs/",
+        "https://internshala.com/jobs/work-from-home-jobs/",
+    ]
+
+    def scrape(self, settings: dict[str, Any], wave: int = 1) -> list[JobListing]:
         results: list[JobListing] = []
         seen_urls: set[str] = set()
 
-        for page_url in self.INTERNSHIP_URLS:
-            results.extend(self._scrape_page(page_url, is_job=False, seen_urls=seen_urls))
-            self.polite_sleep(1.1)
+        if wave == 1:
+            pages = (1,)
+            intern_urls = self.INTERNSHIP_URLS
+            job_urls = self.JOB_URLS
+        elif wave == 2:
+            pages = (2, 3, 4)
+            intern_urls = self.INTERNSHIP_URLS + self.EXTRA_INTERNSHIP_URLS
+            job_urls = self.JOB_URLS + self.EXTRA_JOB_URLS
+        else:
+            pages = (5, 6, 7)
+            intern_urls = self.INTERNSHIP_URLS + self.EXTRA_INTERNSHIP_URLS
+            job_urls = self.JOB_URLS + self.EXTRA_JOB_URLS
 
-        for page_url in self.JOB_URLS:
-            results.extend(self._scrape_page(page_url, is_job=True, seen_urls=seen_urls))
-            self.polite_sleep(1.1)
+        for base_url in intern_urls:
+            for p in pages:
+                page_url = base_url if p == 1 else f"{base_url.rstrip('/')}/page-{p}/"
+                found = self._scrape_page(page_url, is_job=False, seen_urls=seen_urls)
+                results.extend(found)
+                self.polite_sleep(0.9)
+                if not found:
+                    break
 
-        logger.info("Internshala collected %d raw listings", len(results))
+        for base_url in job_urls:
+            for p in pages:
+                page_url = base_url if p == 1 else f"{base_url.rstrip('/')}/page-{p}/"
+                found = self._scrape_page(page_url, is_job=True, seen_urls=seen_urls)
+                results.extend(found)
+                self.polite_sleep(0.9)
+                if not found:
+                    break
+
+        logger.info("Internshala (wave %d) collected %d raw listings", wave, len(results))
         return results
 
     def _scrape_page(self, page_url: str, is_job: bool, seen_urls: set[str]) -> list[JobListing]:

@@ -27,7 +27,11 @@ def _build_concise_description(job: JobListing, matched_skills: list[str]) -> st
         if len(s_clean) < 25:
             continue
         sl = s_clean.lower()
-        if any(skip in sl for skip in ("equal opportunity employer", "privacy policy", "cookie", "eeo statement", "about us at ", "founded in ")):
+        if any(skip in sl for skip in (
+            "equal opportunity employer", "privacy policy", "cookie", "eeo statement",
+            "about us at ", "founded in ", "join or sign in", "forgot password",
+            "sign in with email", "new to linkedin", "back to all jobs", "apply now",
+        )):
             continue
         picked.append(s_clean)
         char_count += len(s_clean)
@@ -59,8 +63,8 @@ def score_listing(job: JobListing, profile: dict[str, Any]) -> JobListing:
     matched_sec = [kw for kw in sec_kws if _keyword_present(kw, combined)]
     matched_all = matched_core + [k for k in matched_sec if k not in matched_core]
 
-    skill_pts = min(30, len(matched_core) * 5) + min(10, len(matched_sec) * 2)
-    role_title_bonus = 5 if any(
+    skill_pts = min(32, len(matched_core) * 6) + min(10, len(matched_sec) * 3)
+    role_title_bonus = 6 if any(
         k in title_l for k in ("software", "sde", "backend", "full stack", "fullstack", "java", "kotlin", "android", "developer", "engineer", "ai", "llm")
     ) else 0
     skill_total = min(45, skill_pts + role_title_bonus)

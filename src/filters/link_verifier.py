@@ -146,8 +146,10 @@ class LinkVerifier:
             if jsonld_desc and len(jsonld_desc) > len(job.description):
                 job.description = jsonld_desc[:6000]
             elif len(job.description) < 250 and len(page_text) > 300:
-                # Extract main JD area for LinkedIn/Internshala/Unstop
-                main_el = soup.select_one(".description__text, .show-more-less-html__markup, .internship_details, main, article")
+                # Extract main JD area for LinkedIn/Internshala/Unstop (prefer actual description body over nav/login boilerplate)
+                main_el = soup.select_one(
+                    ".show-more-less-html__markup, .description__text, .internship_details, .individual_internship_details, main, article"
+                )
                 extracted = main_el.get_text(" ", strip=True) if main_el else page_text[:4000]
                 if len(extracted) > len(job.description):
                     job.description = extracted[:6000]

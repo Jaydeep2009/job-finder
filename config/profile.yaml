@@ -13,7 +13,11 @@ thresholds:
   min_ppo_ctc_lpa: 7.0
   max_experience_years_allowed: 1.5
   min_confidence_to_send: 45
+  high_confidence_cutoff: 80
+  min_high_confidence_count: 20
+  min_total_opportunities: 30
   max_listings_per_email: 60
+  safety_max_scrape_minutes: 150
 
 locations:
   india_cities:

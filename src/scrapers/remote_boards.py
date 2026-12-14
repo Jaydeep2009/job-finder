@@ -16,12 +16,16 @@ class RemoteBoardsScraper(BaseScraper):
 
     name = "remote_boards"
 
-    def scrape(self, settings: dict[str, Any]) -> list[JobListing]:
+    def scrape(self, settings: dict[str, Any], wave: int = 1) -> list[JobListing]:
         results: list[JobListing] = []
-        results.extend(self._scrape_remotive())
-        results.extend(self._scrape_remoteok())
-        results.extend(self._scrape_himalayas())
-        logger.info("RemoteBoards collected %d raw listings", len(results))
+        if wave == 1:
+            results.extend(self._scrape_remotive())
+            results.extend(self._scrape_remoteok())
+            results.extend(self._scrape_himalayas())
+            results.extend(self._scrape_arbeitnow())
+        elif wave == 2:
+            results.extend(self._scrape_arbeitnow(pages=(2, 3, 4)))
+        logger.info("RemoteBoards (wave %d) collected %d raw listings", wave, len(results))
         return results
 
     def _scrape_remotive(self) -> list[JobListing]:
@@ -155,4 +159,42 @@ class RemoteBoardsScraper(BaseScraper):
         except Exception as exc:
             logger.debug("Himalayas error: %s", exc)
         self.polite_sleep()
+        return items
+
+    def _scrape_arbeitnow(self, pages: tuple[int, ...] = (1,)) -> list[JobListing]:
+        items: list[JobListing] = []
+        for page in pages:
+            try:
+                resp = self.session.get("https://www.arbeitnow.com/api/job-board-api", params={"page": page}, timeout=15)
+                if resp.status_code != 200:
+                    break
+                for job in resp.json().get("data", []):
+                    if not job.get("remote"):
+                        continue
+                    title = (job.get("title") or "").strip()
+                    company = (job.get("company_name") or "").strip()
+                    url = (job.get("url") or "").strip()
+                    loc = (job.get("location") or "Remote").strip()
+                    if not title or not url:
+                        continue
+                    desc = html_to_text(job.get("description", ""))
+                    if not any(k in f"{loc} {desc[:600]}".lower() for k in ("worldwide", "anywhere", "india", "remote", "global", "async")):
+                        continue
+                    jtype, is_ppo = infer_job_type(title, desc)
+                    items.append(
+                        JobListing(
+                            title=title,
+                            company=company,
+                            url=url,
+                            source="Arbeitnow (Remote)",
+                            location=f"Remote ({loc})",
+                            description=desc[:6000],
+                            job_type=jtype,
+                            is_remote=True,
+                            is_ppo=is_ppo,
+                        )
+                    )
+            except Exception as exc:
+                logger.debug("Arbeitnow page %d error: %s", page, exc)
+            self.polite_sleep()
         return items

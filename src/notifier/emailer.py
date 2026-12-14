@@ -108,8 +108,9 @@ def render_email_html(
     <div style="padding:18px 24px;">
       <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;font-size:13px;color:#374151;">
         <strong>Run Summary:</strong> Found <strong>{len(jobs)}</strong> new verified openings
-        ({len(ppo_jobs)} Intern+PPO, {len(fte_jobs)} Full-Time 7+ LPA, {len(intern_jobs)} Internships 15k+) &bull;
-        Scanned <strong>{stats.get('raw_scraped', 0)}</strong> listings across <strong>{stats.get('sources_count', 0)}</strong> sources in <strong>{stats.get('duration_str', '0m')}</strong>.
+        (<strong>{stats.get('high_conf_80_plus', 0)}</strong> at 80%+ match &bull; {len(ppo_jobs)} Intern+PPO, {len(fte_jobs)} Full-Time 7+ LPA, {len(intern_jobs)} Internships 15k+) &bull;
+        Scanned <strong>{stats.get('raw_scraped', 0)}</strong> listings across <strong>{stats.get('waves_run', 1)}</strong> search wave(s) in <strong>{stats.get('duration_str', '0m')}</strong>.
+        {'<div style="margin-top:6px;color:#065f46;font-weight:600;">✅ Target Met: &ge;20 opportunities at 80%+ match and &ge;30 total opportunities.</div>' if stats.get('targets_met') else '<div style="margin-top:6px;color:#92400e;">ℹ️ Completed all search waves up to safety limit; sending all verified unseen opportunities found so far.</div>'}
       </div>
       {empty_banner}
       {section("🚀 Internship + PPO (Focus: 7+ LPA PPO)", ppo_jobs)}

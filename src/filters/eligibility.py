@@ -48,7 +48,11 @@ def check_location_eligible(job: JobListing, profile: dict[str, Any]) -> tuple[b
     return False, f"Location not confirmed India/Remote: {job.location}"
 
 
-def check_batch_and_experience(job: JobListing, profile: dict[str, Any]) -> tuple[bool, str]:
+def check_batch_and_experience(
+    job: JobListing,
+    profile: dict[str, Any],
+    is_pre_filter: bool = False,
+) -> tuple[bool, str]:
     title_l = job.title.lower()
     desc_l = (job.description or "").lower()
     # Scan full description so requirements near the bottom aren't missed
@@ -138,7 +142,11 @@ def check_batch_and_experience(job: JobListing, profile: dict[str, Any]) -> tupl
 
     # 5. For Full-Time Jobs, require explicit 2027 / New Grad / Fresher / Campus / Entry-Level signal
     # so generic experienced full-time roles don't slip through!
+    # During pre-filtering on short search-card snippets (e.g. LinkedIn Guest before full JD fetch),
+    # defer this check until LinkVerifier fetches the full job description.
     if job.job_type == JobType.JOB:
+        if is_pre_filter and len(desc_l) < 220:
+            return True, "Pre-filter deferred full-JD 2027 check"
         fresher_2027_cues = (
             "2027",
             "fresher",
@@ -181,11 +189,11 @@ def check_batch_and_experience(job: JobListing, profile: dict[str, Any]) -> tupl
     return True, "Internship / Intern+PPO eligible for 2027 student"
 
 
-def is_eligible(job: JobListing, profile: dict[str, Any]) -> tuple[bool, str]:
+def is_eligible(job: JobListing, profile: dict[str, Any], is_pre_filter: bool = False) -> tuple[bool, str]:
     loc_ok, loc_reason = check_location_eligible(job, profile)
     if not loc_ok:
         return False, loc_reason
-    exp_ok, exp_reason = check_batch_and_experience(job, profile)
+    exp_ok, exp_reason = check_batch_and_experience(job, profile, is_pre_filter=is_pre_filter)
     if not exp_ok:
         return False, exp_reason
     return True, f"{loc_reason} | {exp_reason}"
