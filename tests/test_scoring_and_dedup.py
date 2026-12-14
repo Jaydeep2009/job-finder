@@ -6,6 +6,7 @@ from src.filters.compensation import evaluate_compensation
 from src.filters.deduplicator import Deduplicator
 from src.filters.link_verifier import IST, parse_deadline_from_text
 from src.models import JobListing, JobType
+from src.notifier.emailer import render_email_html
 from src.scoring.confidence import score_listing
 
 
@@ -58,3 +59,29 @@ def test_deadline_parsing_and_scoring():
     score_listing(job, cfg["profile"])
     assert job.confidence_score >= 85
     assert "java" in job.matched_keywords
+
+
+def test_email_renders_separate_job_board_section():
+    naukri_job = JobListing(
+        title="Trainee Software Engineer",
+        company="TechCorp",
+        url="https://www.naukri.com/job-1",
+        source="Naukri",
+        location="Pune, India",
+        confidence_score=74,
+        short_summary="Java and Spring Boot trainee role.",
+        job_type=JobType.JOB,
+    )
+    gh_job = JobListing(
+        title="Software Engineer Intern",
+        company="Razorpay",
+        url="https://boards.greenhouse.io/razorpay/1",
+        source="Greenhouse (Razorpay)",
+        location="Bengaluru, India",
+        confidence_score=90,
+        short_summary="Backend intern role.",
+        job_type=JobType.INTERNSHIP,
+    )
+    html_out = render_email_html([gh_job, naukri_job], {"raw_scraped": 100, "waves_run": 1, "duration_str": "5m", "high_conf_80_plus": 1, "targets_met": False})
+    assert "Naukri, Indeed &amp; Glassdoor Openings (1)" in html_out
+    assert "Internships (₹15,000+/month) (1)" in html_out

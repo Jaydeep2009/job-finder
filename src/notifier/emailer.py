@@ -71,9 +71,13 @@ def render_email_html(
     stats: dict[str, Any],
 ) -> str:
     now_ist = datetime.now(IST).strftime("%d %b %Y, %I:%M %p IST")
-    ppo_jobs = [j for j in jobs if j.job_type == JobType.INTERN_PPO]
-    fte_jobs = [j for j in jobs if j.job_type == JobType.JOB]
-    intern_jobs = [j for j in jobs if j.job_type == JobType.INTERNSHIP]
+    job_board_sources = {"Naukri", "Indeed", "Glassdoor"}
+    board_jobs = [j for j in jobs if j.source in job_board_sources]
+    other_jobs = [j for j in jobs if j.source not in job_board_sources]
+
+    ppo_jobs = [j for j in other_jobs if j.job_type == JobType.INTERN_PPO]
+    fte_jobs = [j for j in other_jobs if j.job_type == JobType.JOB]
+    intern_jobs = [j for j in other_jobs if j.job_type == JobType.INTERNSHIP]
 
     def section(heading: str, items: list[JobListing]) -> str:
         if not items:
@@ -108,7 +112,7 @@ def render_email_html(
     <div style="padding:18px 24px;">
       <div style="background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;font-size:13px;color:#374151;">
         <strong>Run Summary:</strong> Found <strong>{len(jobs)}</strong> new verified openings
-        (<strong>{stats.get('high_conf_80_plus', 0)}</strong> at 80%+ match &bull; {len(ppo_jobs)} Intern+PPO, {len(fte_jobs)} Full-Time 7+ LPA, {len(intern_jobs)} Internships 15k+) &bull;
+        (<strong>{stats.get('high_conf_80_plus', 0)}</strong> at 80%+ match &bull; {len(ppo_jobs)} Intern+PPO, {len(fte_jobs)} Full-Time 7+ LPA, {len(intern_jobs)} Internships 15k+, {len(board_jobs)} Naukri/Indeed/Glassdoor) &bull;
         Scanned <strong>{stats.get('raw_scraped', 0)}</strong> listings across <strong>{stats.get('waves_run', 1)}</strong> search wave(s) in <strong>{stats.get('duration_str', '0m')}</strong>.
         {'<div style="margin-top:6px;color:#065f46;font-weight:600;">✅ Target Met: &ge;20 opportunities at 80%+ match and &ge;30 total opportunities.</div>' if stats.get('targets_met') else '<div style="margin-top:6px;color:#92400e;">ℹ️ Completed all search waves up to safety limit; sending all verified unseen opportunities found so far.</div>'}
       </div>
@@ -116,6 +120,7 @@ def render_email_html(
       {section("🚀 Internship + PPO (Focus: 7+ LPA PPO)", ppo_jobs)}
       {section("💼 Full-Time Jobs (7+ LPA / Top Tier)", fte_jobs)}
       {section("🎓 Internships (₹15,000+/month)", intern_jobs)}
+      {section("🔍 Naukri, Indeed & Glassdoor Openings", board_jobs)}
       <p style="margin-top:26px;font-size:12px;color:#6b7280;text-align:center;">
         All links verified active prior to delivery &bull; Duplicates filtered automatically &bull; Job Finder Workflow
       </p>

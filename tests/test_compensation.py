@@ -104,3 +104,28 @@ def test_top_company_unlisted_ctc_allowed():
     res = evaluate_compensation(msft, profile, companies)
     assert res.passed
     assert res.is_top_company_tier
+
+
+def test_annual_salary_on_internship_converted_to_monthly():
+    cfg = _settings()
+    profile, companies = cfg["profile"], cfg["companies"]
+
+    low_apprentice = JobListing(
+        title="Apprentice Software Engineer",
+        company="Some Co",
+        url="https://www.naukri.com/1",
+        source="Naukri",
+        salary_raw="INR 50000-125000/year",
+        job_type=JobType.INTERNSHIP,
+    )
+    assert not evaluate_compensation(low_apprentice, profile, companies).passed
+
+    good_intern_yr = JobListing(
+        title="Software Developer Intern",
+        company="Some Co",
+        url="https://www.naukri.com/2",
+        source="Naukri",
+        salary_raw="INR 240000-300000/year",
+        job_type=JobType.INTERNSHIP,
+    )
+    assert evaluate_compensation(good_intern_yr, profile, companies).passed

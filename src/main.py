@@ -370,9 +370,15 @@ def run_pipeline(
         total_fresh_unseen += fresh_cnt
         total_pre_eligible += pre_cnt
 
-    # Final ranking & email delivery
+    # Final ranking & email delivery (reserve up to 15 slots for Naukri/Indeed/Glassdoor so they aren't crowded out)
     verified_candidates.sort(key=lambda j: j.confidence_score, reverse=True)
-    final_jobs = verified_candidates[:max_send]
+    board_sources = {"Naukri", "Indeed", "Glassdoor"}
+    board_picks = [j for j in verified_candidates if j.source in board_sources][:15]
+    board_urls = {j.url for j in board_picks}
+    other_picks = [j for j in verified_candidates if j.url not in board_urls]
+    remaining_slots = max(0, max_send - len(board_picks))
+    final_jobs = other_picks[:remaining_slots] + board_picks
+    final_jobs.sort(key=lambda j: j.confidence_score, reverse=True)
     final_jobs = enrich_top_listings_with_llm(final_jobs, env, max_items=20)
 
     met, hc_final, tot_final = _targets_status(final_jobs, min_high_conf, high_conf_cutoff, min_total)

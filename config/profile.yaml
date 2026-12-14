@@ -222,6 +222,11 @@ target_roles:
     - "sap abap"
     - "mainframe"
     - "cobol"
+    - "ar calling"
+    - "calling"
+    - "client engagement"
+    - "process associate"
+    - "campus to corporate"
 
 # Keywords extracted directly from Jaydeep's resume for scoring & search queries
 resume_skills:

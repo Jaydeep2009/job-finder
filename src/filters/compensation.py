@@ -236,6 +236,19 @@ def evaluate_compensation(
             info.passed = True
             return info
 
+        # Handle annual pay listed on an internship/apprentice (e.g. INR 1,20,000/yr = ₹10,000/mo)
+        if info.ctc_lpa_max is not None:
+            monthly_equiv = int((info.ctc_lpa_max * 100_000.0) / 12.0)
+            info.is_explicit = True
+            info.stipend_inr_max = monthly_equiv
+            info.display_label = f"₹{monthly_equiv:,}/mo (~{info.ctc_lpa_max:g} LPA)"
+            if monthly_equiv < min_intern_stipend:
+                info.passed = False
+                info.rejection_reason = f"Annual intern pay ~₹{monthly_equiv:,}/mo < ₹{min_intern_stipend:,}/mo"
+                return info
+            info.passed = True
+            return info
+
         if is_top_co:
             info.display_label = "Stipend Unlisted (Verified High-Pay Company)"
             info.passed = True

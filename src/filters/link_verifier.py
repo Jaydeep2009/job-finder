@@ -121,7 +121,7 @@ class LinkVerifier:
                     or job.source.startswith("Greenhouse")
                     or job.source.startswith("Lever")
                     or job.source.startswith("Ashby")
-                    or job.source == "LinkedIn"
+                    or job.source in ("LinkedIn", "Indeed", "Glassdoor", "Naukri")
                 ):
                     job.link_verified = True
                     job.final_url = job.url
