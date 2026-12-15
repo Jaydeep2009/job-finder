@@ -1034,6 +1034,66 @@
       "title": "Intern - Software Engineer",
       "company": "Implyfree",
       "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-vega-visionary-training-fze1797315335": {
+      "title": "Full Stack Development",
+      "company": "Vega Visionary Training FZE",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-full-stack-development-backend-internship-at-vega-visionary-training-fze1797322126": {
+      "title": "Full Stack Development - Backend",
+      "company": "Vega Visionary Training FZE",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://internshala.com/internship/detail/sde-instructor-mtech-students-only-internship-in-bangalore-at-bosscoder-academy1796630672": {
+      "title": "SDE + Instructor (MTech Students Only)",
+      "company": "Bosscoder Academy",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-think411797329473": {
+      "title": "Full Stack Development",
+      "company": "Think41",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://internshala.com/internship/detail/full-stack-development-internship-in-nagpur-at-gristip1797327500": {
+      "title": "Full Stack Development",
+      "company": "Gristip",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-at-xander-continental-llp-4501485998": {
+      "title": "Full Stack Engineer",
+      "company": "Xander Continental LLP",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/android-developer-at-colourdrive-4500710084": {
+      "title": "Android Developer",
+      "company": "ColourDrive",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://eyerov.keka.com/careers/jobdetails/174197?source=indeed+job+posts": {
+      "title": "Full Stack Developer Intern",
+      "company": "IROV TECHNOLOGIES PRIVATE LIMITED",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://www.renderinfotech.com/internship-at-render-infotech": {
+      "title": "Android App Developer Intern",
+      "company": "Render Infotech",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://internshala.com/job/detail/fresher-remote-part-time-campus-ambassador-performance-based-job-at-telus-international-ai-inc1797330094": {
+      "title": "Campus Ambassador (Performance Based)",
+      "company": "TELUS International AI Inc. (Las Vegas, United States)",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://www.naukri.com/job-listings-software-engineer-intern-seismic-software-hyderabad-0-to-1-years-151226013868": {
+      "title": "Software Engineer Intern",
+      "company": "Seismic Software",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/node-js-development-internship-in-jaipur-at-and-we-support-india-4498826685": {
+      "title": "Node.js Development Internship in Jaipur",
+      "company": "AND WE SUPPORT INDIA",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
     }
   },
   "seen_fingerprints": {
@@ -2071,6 +2131,66 @@
       "company_norm": "implyfree",
       "title_norm": "intern engineer",
       "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "664db1033ce3c88bde0ba6f4": {
+      "company_norm": "vega visionary training fze",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "49352b9f187cbdb346b16612": {
+      "company_norm": "vega visionary training fze",
+      "title_norm": "full stack development backend",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "4858117a217314c685be5e09": {
+      "company_norm": "bosscoder academy",
+      "title_norm": "sde instructor mtech students only",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "a564d3afa697b9ea69bafd33": {
+      "company_norm": "think41",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "d4924b761d54cbdcf56016db": {
+      "company_norm": "gristip",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "e7f157c792fa8a0b4acfec7b": {
+      "company_norm": "xander continental llp",
+      "title_norm": "full stack engineer",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "7cd098d786c7fcfb63e422a1": {
+      "company_norm": "colourdrive",
+      "title_norm": "android developer",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "16b7602e419f68589a6f550b": {
+      "company_norm": "irov",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "643a236ce6be28b296d42669": {
+      "company_norm": "render infotech",
+      "title_norm": "android app developer intern",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "a687a627a11684e78a9aff7f": {
+      "company_norm": "telus international ai las vegas united states",
+      "title_norm": "campus ambassador performance based",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "0e0c40c70cb96fbab1fd2163": {
+      "company_norm": "seismic",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "c384ae9d234a8e6a1ab72a0e": {
+      "company_norm": "and we support",
+      "title_norm": "node js development internship in jaipur",
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
     }
   }
 }
