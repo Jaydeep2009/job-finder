@@ -979,6 +979,61 @@
       "title": "Fresher & Experience | International Voice & Blended Process | Kolkata",
       "company": "Human Before Resource",
       "sent_at": "2026-12-14T19:48:39.602966+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-at-idea-elan-india-4497923381": {
+      "title": "Full Stack Developer",
+      "company": "Idea Elan India",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-stackular-4489554891": {
+      "title": "Full Stack Developer Intern",
+      "company": "Stackular",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-hawk-aerospace-4500352671": {
+      "title": "Full Stack developer Intern",
+      "company": "Hawk Aerospace",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://3scsolution.keka.com/careers/jobdetails/169840?source=indeed+job+posts": {
+      "title": "SDET1",
+      "company": "SS Supply Chain Solution",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/frontend-developer-intern-at-thinknovaa-pvt-ltd-4500966898": {
+      "title": "Frontend Developer Intern",
+      "company": "ThinkNovaa Pvt. Ltd.",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/web-developer-intern-at-uav-marketplace-4494030593": {
+      "title": "Web Developer Intern",
+      "company": "UAV Marketplace",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/generative-ai-intern-fresher-at-neo-tech-ai-4500902761": {
+      "title": "Generative AI Intern Fresher",
+      "company": "Neo Tech AI",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/apprentice-retail-ops-at-target-4498488399": {
+      "title": "Apprentice - Retail Ops",
+      "company": "Target",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://www.mindrops.com/company/careers/devops-engineer-intern": {
+      "title": "DevOps Engineer Intern",
+      "company": "Mindrops",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/artificial-intelligence-intern-fresher-at-neo-tech-ai-4499794927": {
+      "title": "Artificial Intelligence intern Fresher",
+      "company": "Neo Tech AI",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "https://www.naukri.com/job-listings-intern-software-engineer-implyfree-remote-0-to-3-years-111226503863": {
+      "title": "Intern - Software Engineer",
+      "company": "Implyfree",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
     }
   },
   "seen_fingerprints": {
@@ -1961,6 +2016,61 @@
       "company_norm": "human before resource",
       "title_norm": "fresher experience international voice blended process kolkata",
       "sent_at": "2026-12-14T19:48:39.602966+00:00"
+    },
+    "0cdc69ad33712f6feb4bad52": {
+      "company_norm": "idea elan",
+      "title_norm": "full stack developer",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "b9545dcb2707cc071225ff1a": {
+      "company_norm": "stackular",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "cbef0c2b1c194ff58a483abb": {
+      "company_norm": "hawk aerospace",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "c627b5f87ce4ad13de7c4890": {
+      "company_norm": "ss supply chain solution",
+      "title_norm": "sdet1",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "af54860c4ae10ad5a3267e2f": {
+      "company_norm": "thinknovaa",
+      "title_norm": "frontend developer intern",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "34680b08bf42caade8586d4e": {
+      "company_norm": "uav marketplace",
+      "title_norm": "web developer intern",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "4d814716a826d22bc3344062": {
+      "company_norm": "neo ai",
+      "title_norm": "generative ai intern fresher",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "6d9284a8dc985fe5c08f94c8": {
+      "company_norm": "target",
+      "title_norm": "apprentice retail ops",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "5c94364b2b5d2bc59529b238": {
+      "company_norm": "mindrops",
+      "title_norm": "devops engineer intern",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "3377d5590a236682ec651acf": {
+      "company_norm": "neo ai",
+      "title_norm": "artificial intelligence intern fresher",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
+    },
+    "4d948ce47b6afd018078e108": {
+      "company_norm": "implyfree",
+      "title_norm": "intern engineer",
+      "sent_at": "2026-12-15T03:16:02.323400+00:00"
     }
   }
 }
