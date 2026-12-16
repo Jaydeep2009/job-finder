@@ -1143,7 +1143,62 @@
     "https://in.linkedin.com/jobs/view/node-js-development-internship-in-jaipur-at-and-we-support-india-4498826685": {
       "title": "Node.js Development Internship in Jaipur",
       "company": "AND WE SUPPORT INDIA",
-      "sent_at": "2026-12-16T00:51:10.457315+00:00"
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4501495709": {
+      "title": "Back End Developer",
+      "company": "Xander Continental LLP",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-development-internship-in-bangalore-at-think41-4503005233": {
+      "title": "Full Stack Development Internship in Bangalore",
+      "company": "Think41",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/java-specialist-i-software-engineering-at-qloron-pvt-ltd-4491169375": {
+      "title": "Java Specialist I - Software Engineering",
+      "company": "Qloron Pvt Ltd",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/internship-android-hmi-development-at-harman-india-4492605365": {
+      "title": "Internship - Android HMI Development",
+      "company": "HARMAN India",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-intern-at-finarc-os-4501479843": {
+      "title": "Full Stack Engineer Intern",
+      "company": "FinArc OS",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-intern-at-ge-vernova-4500977840": {
+      "title": "Software Intern",
+      "company": "GE Vernova",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/engineering-intern-%E2%80%93-transport-analytics-at-kaleris-4487626455": {
+      "title": "Engineering Intern \u2013 Transport Analytics",
+      "company": "Kaleris",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-1-at-procore-technologies-4502658231": {
+      "title": "Software Engineer 1",
+      "company": "Procore Technologies",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/genai-machine-learning-intern-at-motorola-solutions-4502702606": {
+      "title": "GenAI & Machine Learning Intern",
+      "company": "Motorola Solutions",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/ai-augmented-full-stack-developer-bsa-at-daimler-truck-innovation-center-india-dtici-4492571407": {
+      "title": "AI Augmented - Full Stack Developer BSA",
+      "company": "Daimler Truck Innovation Center India (DTICI)",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/generative-ai-engineer-at-data-eminence-4501217930": {
+      "title": "Generative AI Engineer",
+      "company": "Data Eminence",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
     }
   },
   "seen_fingerprints": {
@@ -2290,7 +2345,62 @@
     "c384ae9d234a8e6a1ab72a0e": {
       "company_norm": "and we support",
       "title_norm": "node js development internship in jaipur",
-      "sent_at": "2026-12-16T00:51:10.457315+00:00"
+      "sent_at": "2026-12-15T22:20:26.560363+00:00"
+    },
+    "f5058c0a0c5e197835529959": {
+      "company_norm": "xander continental llp",
+      "title_norm": "back end developer",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "70793f4324773b028b652c0e": {
+      "company_norm": "think41",
+      "title_norm": "full stack development internship in bangalore",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "06ad7bf9009eb3c18d8fb63b": {
+      "company_norm": "qloron",
+      "title_norm": "java specialist i engineering",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "724c2fe5440446e0fc930e6f": {
+      "company_norm": "harman",
+      "title_norm": "internship android hmi development",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "695afafa414c1771fbdf58e5": {
+      "company_norm": "finarc os",
+      "title_norm": "full stack engineer intern",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "ccbd964200c4ea1f7ce0cae9": {
+      "company_norm": "ge vernova",
+      "title_norm": "intern",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "16833c39f974687eae5ab96b": {
+      "company_norm": "kaleris",
+      "title_norm": "engineering intern transport analytics",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "b6b19af2167067c0e747e1ce": {
+      "company_norm": "procore",
+      "title_norm": "engineer 1",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "59a35483804f687c5be9462d": {
+      "company_norm": "motorola",
+      "title_norm": "genai machine learning intern",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "ef8588da1214c27ee7ebb490": {
+      "company_norm": "daimler truck innovation center dtici",
+      "title_norm": "ai augmented full stack developer bsa",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
+    },
+    "e0ab4e5c0930aa69221bb0bd": {
+      "company_norm": "data eminence",
+      "title_norm": "generative ai engineer",
+      "sent_at": "2026-12-16T03:22:00.514207+00:00"
     }
   }
 }
