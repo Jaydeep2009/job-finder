@@ -1394,6 +1394,66 @@
       "title": "Front End Developer Internship",
       "company": "PrepLinc AI",
       "sent_at": "2026-12-18T03:16:05.993280+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-mern-stack-web-application-development-at-college-kaksha-4503957296": {
+      "title": "Full Stack Developer \u2013 MERN Stack & Web Application Development",
+      "company": "College KakshA",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-development-engineer-sde-1-remote-at-keel-4502922227": {
+      "title": "Software Development Engineer (SDE 1) - Remote",
+      "company": "Keel",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-intern-django-backend-at-examduo-ai-4503943554": {
+      "title": "Software Developer Intern - Django Backend",
+      "company": "ExamDuo.ai",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/android-developer-at-data-eminence-4502428398": {
+      "title": "Android Developer",
+      "company": "Data Eminence",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://stripe.com/careers/listing/software-engineer-new-grad/8130876?gh_jid=8130876": {
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/python-back-end-developer-internship-at-nammaguru-edtech-india-private-limited-4502049899": {
+      "title": "Python Back-End Developer Internship",
+      "company": "NammaGuru EdTech India Private Limited",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://www.naukri.com/job-listings-software-development-engineer-intern-avenuesai-bengaluru-0-to-1-years-181226011243": {
+      "title": "Software Development Engineer Intern",
+      "company": "AvenuesAI",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://www.naukri.com/job-listings-relationship-officer-apprenticeship-across-andhra-pradesh-apac-financial-services-anakapalle-machilipatnam-nellore-0-to-1-years-181226016858": {
+      "title": "Relationship Officer - Apprenticeship (Across Andhra Pradesh)",
+      "company": "Apac Financial Services",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://www.naukri.com/job-listings-relationship-officer-apprenticeship-across-tamil-nadu-1-apac-financial-services-madurai-sivakasi-tenkasi-0-to-1-years-181226017341": {
+      "title": "Relationship Officer - Apprenticeship (Across Tamil Nadu 1 )",
+      "company": "Apac Financial Services",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://www.naukri.com/job-listings-relationship-officer-apprenticeship-across-telangana-apac-financial-services-warangal-nizamabad-rayalaseema-0-to-1-years-181226017177": {
+      "title": "Relationship Officer - Apprenticeship (Across Telangana)",
+      "company": "Apac Financial Services",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://www.naukri.com/job-listings-relationship-officer-apprenticeship-across-rajasthan-apac-financial-services-kota-ajmer-jodhpur-0-to-1-years-181226017760": {
+      "title": "Relationship Officer - Apprenticeship (Across Rajasthan)",
+      "company": "Apac Financial Services",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "https://www.naukri.com/job-listings-relationship-officer-apprenticeship-across-tamil-nadu-2-apac-financial-services-kallakkurichi-kumbakonam-salem-0-to-1-years-181226017556": {
+      "title": "Relationship Officer - Apprenticeship (Across Tamil Nadu 2)",
+      "company": "Apac Financial Services",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
     }
   },
   "seen_fingerprints": {
@@ -2786,6 +2846,66 @@
       "company_norm": "preplinc ai",
       "title_norm": "front end developer internship",
       "sent_at": "2026-12-18T03:16:05.993280+00:00"
+    },
+    "86d6f43d2b88a2125f04c065": {
+      "company_norm": "college kaksha",
+      "title_norm": "full stack developer mern stack web application development",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "36b6d145626cfa3a1b83aab7": {
+      "company_norm": "keel",
+      "title_norm": "development engineer sde 1 remote",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "dd09cf77412c2ec2080b2a9e": {
+      "company_norm": "examduo ai",
+      "title_norm": "developer intern django backend",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "fcd04a07093cce9ea58e5c33": {
+      "company_norm": "data eminence",
+      "title_norm": "android developer",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "b4a6cae20a567fdb8e4b1f46": {
+      "company_norm": "stripe",
+      "title_norm": "engineer new grad",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "3645c816b2bb6c6b7e483ad8": {
+      "company_norm": "nammaguru edtech",
+      "title_norm": "python back end developer internship",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "e4c3d459bed92763bef9602b": {
+      "company_norm": "avenuesai",
+      "title_norm": "development engineer intern",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "fa52b7e015e2516bd1e54f93": {
+      "company_norm": "apac financial services",
+      "title_norm": "relationship officer apprenticeship across andhra pradesh",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "cf287430b1d2cd43f961993f": {
+      "company_norm": "apac financial services",
+      "title_norm": "relationship officer apprenticeship across tamil nadu 1",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "586a2ea6cf3509a27a86e5a8": {
+      "company_norm": "apac financial services",
+      "title_norm": "relationship officer apprenticeship across telangana",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "ae7569ec477036d1697871a2": {
+      "company_norm": "apac financial services",
+      "title_norm": "relationship officer apprenticeship across rajasthan",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
+    },
+    "782ac7262e21c6bd747b299d": {
+      "company_norm": "apac financial services",
+      "title_norm": "relationship officer apprenticeship across tamil nadu 2",
+      "sent_at": "2026-12-18T08:20:08.624869+00:00"
     }
   }
 }
