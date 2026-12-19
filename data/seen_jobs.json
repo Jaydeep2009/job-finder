@@ -1539,6 +1539,31 @@
       "title": "Python Developer Internship",
       "company": "Zenotalent",
       "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/sde-i-at-design-tokri-4502967468": {
+      "title": "SDE - I",
+      "company": "Design Tokri",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-initx-technologies-4504322784": {
+      "title": "Software Engineer Intern",
+      "company": "InitX Technologies",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010349422770": {
+      "title": "Software Engineer Intern",
+      "company": "Iraa Softech",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010347597938": {
+      "title": "Software Developer Intern",
+      "company": "BuildUForward",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010355917311": {
+      "title": "Software Engineer (SDE 1 - Security Operations)",
+      "company": "Pluang",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3076,6 +3101,31 @@
       "company_norm": "zenotalent",
       "title_norm": "python developer internship",
       "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "2d2f0969169d914f35c67df1": {
+      "company_norm": "design tokri",
+      "title_norm": "sde i",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "c3999d16c1105178f2c4a73c": {
+      "company_norm": "initx",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "5585440aa7fd961fb043db6d": {
+      "company_norm": "iraa softech",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "a2f0cb275376a74e6d36149b": {
+      "company_norm": "builduforward",
+      "title_norm": "developer intern",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    },
+    "3503efa046a54ca74df998c5": {
+      "company_norm": "pluang",
+      "title_norm": "engineer sde 1 security operations",
+      "sent_at": "2026-12-19T08:12:04.947720+00:00"
     }
   }
 }
