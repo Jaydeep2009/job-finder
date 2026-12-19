@@ -1540,30 +1540,55 @@
       "company": "Zenotalent",
       "sent_at": "2026-12-19T03:13:15.296617+00:00"
     },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-auditioncrew-com-4503358524": {
+      "title": "Software Engineer Intern",
+      "company": "Auditioncrew.com",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
     "https://in.linkedin.com/jobs/view/sde-i-at-design-tokri-4502967468": {
       "title": "SDE - I",
       "company": "Design Tokri",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-initx-technologies-4504322784": {
-      "title": "Software Engineer Intern",
-      "company": "InitX Technologies",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "https://in.linkedin.com/jobs/view/ai-ml-full-stack-engineer-remote-0-1-year-experience-at-aavil-inc-4503345977": {
+      "title": "AI/ML- Full Stack Engineer | Remote | 0- 1 Year Experience",
+      "company": "AAVIL Inc",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "https://www.glassdoor.co.in/job-listing/j?jl=1010349422770": {
-      "title": "Software Engineer Intern",
-      "company": "Iraa Softech",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-webalar1797660223": {
+      "title": "Full Stack Development",
+      "company": "Webalar",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "https://www.glassdoor.co.in/job-listing/j?jl=1010347597938": {
-      "title": "Software Developer Intern",
-      "company": "BuildUForward",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "https://in.linkedin.com/jobs/view/full-stack-software-engineer-intern-at-justsoftware-4501815747": {
+      "title": "Full Stack Software Engineer (Intern)",
+      "company": "JustSoftware",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "https://www.glassdoor.co.in/job-listing/j?jl=1010355917311": {
-      "title": "Software Engineer (SDE 1 - Security Operations)",
-      "company": "Pluang",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-code-a-nova-4503357606": {
+      "title": "Full Stack Developer Intern",
+      "company": "Code-A-Nova",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/python-developer-intern-at-nexgenskillshub-4503361209": {
+      "title": "Python Developer Intern",
+      "company": "Nexgenskillshub",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/flutter-android-developer-intern-at-exlo-tech-solutions-4504351001": {
+      "title": "Flutter & Android Developer Intern",
+      "company": "Exlo Tech Solutions",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "https://www.naukri.com/job-listings-ca-fresher-uk-accounting-kp-hr-and-infra-services-pune-0-to-2-years-191226012437": {
+      "title": "CA Fresher(UK Accounting)",
+      "company": "KP Hr And Infra Services",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "https://www.naukri.com/job-listings-international-voice-and-non-voice-roles-freshers-and-experience-axis-services-hyderabad-0-to-4-years-191226014347": {
+      "title": "International VOICE AND NON VOICE ROLES||Freshers AND Experience||",
+      "company": "Axis Services",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3102,30 +3127,55 @@
       "title_norm": "python developer internship",
       "sent_at": "2026-12-19T03:13:15.296617+00:00"
     },
+    "10e70c10ab2ad4e9ca5a754b": {
+      "company_norm": "auditioncrew com",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
     "2d2f0969169d914f35c67df1": {
       "company_norm": "design tokri",
       "title_norm": "sde i",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "c3999d16c1105178f2c4a73c": {
-      "company_norm": "initx",
-      "title_norm": "engineer intern",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "6bceff275c32b8c8e08c682c": {
+      "company_norm": "aavil",
+      "title_norm": "ai ml full stack engineer remote 0 1 year experience",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "5585440aa7fd961fb043db6d": {
-      "company_norm": "iraa softech",
-      "title_norm": "engineer intern",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "6d352fc34c7327b45a39af8a": {
+      "company_norm": "webalar",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "a2f0cb275376a74e6d36149b": {
-      "company_norm": "builduforward",
-      "title_norm": "developer intern",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "0d03ee1a880b7c67fe7c8a36": {
+      "company_norm": "justsoftware",
+      "title_norm": "full stack engineer intern",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     },
-    "3503efa046a54ca74df998c5": {
-      "company_norm": "pluang",
-      "title_norm": "engineer sde 1 security operations",
-      "sent_at": "2026-12-19T08:12:04.947720+00:00"
+    "693b3b50f79ee15aa487edb0": {
+      "company_norm": "code a nova",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "8cc3ef0f94b62fe3bfbee1c9": {
+      "company_norm": "nexgenskillshub",
+      "title_norm": "python developer intern",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "ccb5c219e558c1d49a381be6": {
+      "company_norm": "exlo",
+      "title_norm": "flutter android developer intern",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "a738d44c9ebb0e10c6697f30": {
+      "company_norm": "kp hr and infra services",
+      "title_norm": "ca fresher uk accounting",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "e1e31d0891ffd545ce3a920b": {
+      "company_norm": "axis services",
+      "title_norm": "international voice and non voice roles freshers and experience",
+      "sent_at": "2026-12-19T10:43:05.015262+00:00"
     }
   }
 }
