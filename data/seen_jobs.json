@@ -1454,6 +1454,91 @@
       "title": "Java Full-Stack Fresher",
       "company": "Motivity Labs",
       "sent_at": "2026-12-18T10:50:14.755566+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-intern-django-backend-at-examduo-ai-4503943554": {
+      "title": "Software Developer Intern - Django Backend",
+      "company": "ExamDuo.ai",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537": {
+      "title": "Software Engineer (CPD) - Winter Intern",
+      "company": "Rubrik",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001": {
+      "title": "AI Engineer Internship",
+      "company": "SolvusAI Technologies",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/android-developer-at-data-eminence-4502428398": {
+      "title": "Android Developer",
+      "company": "Data Eminence",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/react-native-intern-at-trip8-4495797166": {
+      "title": "React Native Intern",
+      "company": "Trip8",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655": {
+      "title": "Junior Software/Data Engineer",
+      "company": "CoW DAO",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/apprentice-retail-ops-at-target-in-india-4497429508": {
+      "title": "Apprentice - Retail Ops",
+      "company": "Target in India",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/data-scinece-intern-fresher-at-trueops-vision-4503445631": {
+      "title": "Data Scinece Intern Fresher",
+      "company": "TrueOps Vision",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010357742914": {
+      "title": "Graduate Engineer Trainee",
+      "company": "Wabtec",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010348917542": {
+      "title": "Software Developer Intern",
+      "company": "Clovion Inc.",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010353487786": {
+      "title": "Full Stack Developer Intern",
+      "company": "SGR global",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010331420123": {
+      "title": "AUTONOMOUS AI & MULTIMODAL ENGINEERING INTERN",
+      "company": "Johan Brown Publishing Private Limited",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/python-developer-intern-at-inanovai-technologies-4502516838": {
+      "title": "Python Developer - Intern",
+      "company": "Inanovai Technologies",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010358150691": {
+      "title": "Junior Software Engineer - Fullstack",
+      "company": "Product and Technology",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010354579097": {
+      "title": "MERN Stack Developer Internship",
+      "company": "Appletlogic",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://www.glassdoor.co.in/job-listing/j?jl=1010356755933": {
+      "title": "Flutter Developer Intern",
+      "company": "Fyno Digital",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "https://unstop.com/internships/python-developer-internship-zenotalent-1873034": {
+      "title": "Python Developer Internship",
+      "company": "Zenotalent",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
     }
   },
   "seen_fingerprints": {
@@ -2906,6 +2991,91 @@
       "company_norm": "motivity labs",
       "title_norm": "java full stack fresher",
       "sent_at": "2026-12-18T10:50:14.755566+00:00"
+    },
+    "dd09cf77412c2ec2080b2a9e": {
+      "company_norm": "examduo ai",
+      "title_norm": "developer intern django backend",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "1d7fd93e3e3e5b74b01f6a83": {
+      "company_norm": "rubrik",
+      "title_norm": "engineer cpd winter intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "3c48849354f27a458f6b0a99": {
+      "company_norm": "solvusai",
+      "title_norm": "ai engineer internship",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "fcd04a07093cce9ea58e5c33": {
+      "company_norm": "data eminence",
+      "title_norm": "android developer",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "69dbaeaa0a7f5dcc0cfeaa6d": {
+      "company_norm": "trip8",
+      "title_norm": "react native intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "3dcbc6fc3fa93816df4c6abc": {
+      "company_norm": "cow dao",
+      "title_norm": "junior data engineer",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "2599979842dbec38f94a08af": {
+      "company_norm": "target in",
+      "title_norm": "apprentice retail ops",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "de86e2cfdaafafe7c15713e0": {
+      "company_norm": "trueops vision",
+      "title_norm": "data scinece intern fresher",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "7f6fc6252b3caca04ec7f615": {
+      "company_norm": "wabtec",
+      "title_norm": "graduate engineer trainee",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "14f639ca746571be79ceab4c": {
+      "company_norm": "clovion",
+      "title_norm": "developer intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "562d46a6c9ec3a523a971879": {
+      "company_norm": "sgr global",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "11b6e583d87cd354b1d7d079": {
+      "company_norm": "johan brown publishing",
+      "title_norm": "autonomous ai multimodal engineering intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "b26a1c392b65d9cb1ff2c65c": {
+      "company_norm": "inanovai",
+      "title_norm": "python developer intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "00fada2569ce18af8f680518": {
+      "company_norm": "product and technology",
+      "title_norm": "junior engineer fullstack",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "0ff6ca7e0db6276b65f4da8b": {
+      "company_norm": "appletlogic",
+      "title_norm": "mern stack developer internship",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "65c578f3b37772ed0db107cb": {
+      "company_norm": "fyno digital",
+      "title_norm": "flutter developer intern",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
+    },
+    "1927271a3d8b1810a094a91d": {
+      "company_norm": "zenotalent",
+      "title_norm": "python developer internship",
+      "sent_at": "2026-12-19T03:13:15.296617+00:00"
     }
   }
 }
