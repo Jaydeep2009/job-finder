@@ -1649,6 +1649,11 @@
       "title": "UI/UX & Frontend Development Intern",
       "company": "JNET - Juris Network",
       "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://www.naukri.com/job-listings-fresher-and-experience-grads-and-ug-kolkata-max-8-lpa-apply-outpace-consulting-services-kolkata-0-to-5-years-260125001629": {
+      "title": "Fresher and Experience : Grads  and UG : Kolkata : Max 8 LPA : Apply",
+      "company": "Outpace Consulting Services",
+      "sent_at": "2026-12-20T08:06:02.908553+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3296,6 +3301,11 @@
       "company_norm": "jnet juris network",
       "title_norm": "ui ux frontend development intern",
       "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "24d44adfe143f6c9bda3c4da": {
+      "company_norm": "outpace consulting services",
+      "title_norm": "fresher and experience grads and ug kolkata max 8 lpa apply",
+      "sent_at": "2026-12-20T08:06:02.908553+00:00"
     }
   }
 }
