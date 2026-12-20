@@ -1589,6 +1589,66 @@
       "title": "International VOICE AND NON VOICE ROLES||Freshers AND Experience||",
       "company": "Axis Services",
       "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/computer-science-engineering-intern-at-medinex-workforce-4503370508": {
+      "title": "Computer Science Engineering Intern",
+      "company": "MediNex Workforce",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/back-end-developer-at-worknique-technologies-4503375687": {
+      "title": "Back End Developer",
+      "company": "Worknique Technologies",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-at-talent-to-opportunity-4504355925": {
+      "title": "Full Stack Developer",
+      "company": "Talent to Opportunity",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4504392062": {
+      "title": "Software Engineer Intern",
+      "company": "Wayfair",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://unstop.com/jobs/fresher-software-developer-rezifi-1874470": {
+      "title": "Fresher Software Developer",
+      "company": "Rezifi",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/fullstack-web-development-intern-at-talent-to-opportunity-4504355935": {
+      "title": "FULLSTACK WEB DEVELOPMENT INTERN",
+      "company": "Talent to Opportunity",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://unstop.com/jobs/back-end-developer-rezifi-1874474": {
+      "title": "Back End Developer",
+      "company": "Rezifi",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://unstop.com/internships/front-end-developer-internshipship-research-engine-1874259": {
+      "title": "Front End Developer Internshipship",
+      "company": "Research Engine",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/front-end-developer-intern-web-development-remote-entry-level-at-medinex-workforce-4503367581": {
+      "title": "Front End Developer Intern | Web Development | Remote | Entry-Level",
+      "company": "MediNex Workforce",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/hiring-junior-full-stack-developer-ai-assisted-development-at-smart-vision-techlabs-4503394407": {
+      "title": "Hiring: Junior Full Stack Developer (AI-Assisted Development)",
+      "company": "Smart Vision TechLabs",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://www.naukri.com/job-listings-intern-mern-full-stack-developer-planys-technologies-chennai-0-to-1-years-041126014602": {
+      "title": "Intern - MERN Full Stack Developer",
+      "company": "Planys Technologies",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/ui-ux-frontend-development-intern-at-jnet-juris-network-4502596444": {
+      "title": "UI/UX & Frontend Development Intern",
+      "company": "JNET - Juris Network",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3176,6 +3236,66 @@
       "company_norm": "axis services",
       "title_norm": "international voice and non voice roles freshers and experience",
       "sent_at": "2026-12-19T10:43:05.015262+00:00"
+    },
+    "2d6c06579d222a730fb1b5a1": {
+      "company_norm": "medinex workforce",
+      "title_norm": "computer science engineering intern",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "79a618bf8a87384e033590ce": {
+      "company_norm": "worknique",
+      "title_norm": "back end developer",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "d48a0adc21f4c769ca28b930": {
+      "company_norm": "talent to opportunity",
+      "title_norm": "full stack developer",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "f091be968ced45cd88b86878": {
+      "company_norm": "wayfair",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "290ba5075e5c87ea9ca11170": {
+      "company_norm": "rezifi",
+      "title_norm": "fresher developer",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "6fd6b2123d2c0171e800c3f1": {
+      "company_norm": "talent to opportunity",
+      "title_norm": "fullstack web development intern",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "302662dd3f87034cd5ee1e30": {
+      "company_norm": "rezifi",
+      "title_norm": "back end developer",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "ab1fd96dbe26d1a14b558ff9": {
+      "company_norm": "research engine",
+      "title_norm": "front end developer internshipship",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "49e9545f5e82c9294a24ae8a": {
+      "company_norm": "medinex workforce",
+      "title_norm": "front end developer intern web development remote entry level",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "9321f712ce13fa945246587f": {
+      "company_norm": "smart vision techlabs",
+      "title_norm": "hiring junior full stack developer ai assisted development",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "c4d6764ecfd4b6af84fb1d07": {
+      "company_norm": "planys",
+      "title_norm": "intern mern full stack developer",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
+    },
+    "46b244b2c1ce3686abdf5e71": {
+      "company_norm": "jnet juris network",
+      "title_norm": "ui ux frontend development intern",
+      "sent_at": "2026-12-20T03:16:07.171226+00:00"
     }
   }
 }
