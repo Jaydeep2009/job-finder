@@ -1650,10 +1650,45 @@
       "company": "JNET - Juris Network",
       "sent_at": "2026-12-20T03:16:07.171226+00:00"
     },
-    "https://www.naukri.com/job-listings-fresher-and-experience-grads-and-ug-kolkata-max-8-lpa-apply-outpace-consulting-services-kolkata-0-to-5-years-260125001629": {
-      "title": "Fresher and Experience : Grads  and UG : Kolkata : Max 8 LPA : Apply",
-      "company": "Outpace Consulting Services",
-      "sent_at": "2026-12-20T08:06:02.908553+00:00"
+    "https://in.linkedin.com/jobs/view/software-developer-at-tekskyes-4504504328": {
+      "title": "Software Developer",
+      "company": "TekskyES",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://curriculumassociates.wd5.myworkdayjobs.com/en-US/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1": {
+      "title": "Intern (Software Engineer)",
+      "company": "Curriculum Associates",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/frontend-development-intern-at-talent-to-opportunity-4504502306": {
+      "title": "FRONTEND DEVELOPMENT INTERN",
+      "company": "Talent to Opportunity",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/artificial-intelligence-intern-fresher-at-trueops-vision-4503445235": {
+      "title": "Artificial Intelligence Intern Fresher",
+      "company": "TrueOps Vision",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://www.naukri.com/job-listings-fresher-hiring-production-apprentice-haier-appliances-pune-talentcorp-solutions-pune-garhmukteshwar-agra-vrindavan-0-to-2-years-201226004727": {
+      "title": "Fresher Hiring Production Apprentice | Haier Appliances | Pune",
+      "company": "Talentcorp Solutions Pune",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/ai-engineer-intern-at-16-alpha-4503369696": {
+      "title": "AI Engineer Intern",
+      "company": "16 Alpha",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/agentic-ai-intern-fresher-at-neo-tech-ai-4500901828": {
+      "title": "Agentic AI intern Fresher",
+      "company": "Neo Tech AI",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://unstop.com/internships/odoo-erp-developer-internship-akshix-1875038": {
+      "title": "Odoo ERP Developer Internship",
+      "company": "AkshiX",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3302,10 +3337,45 @@
       "title_norm": "ui ux frontend development intern",
       "sent_at": "2026-12-20T03:16:07.171226+00:00"
     },
-    "24d44adfe143f6c9bda3c4da": {
-      "company_norm": "outpace consulting services",
-      "title_norm": "fresher and experience grads and ug kolkata max 8 lpa apply",
-      "sent_at": "2026-12-20T08:06:02.908553+00:00"
+    "4aa16f90da9edd8e17e7c991": {
+      "company_norm": "tekskyes",
+      "title_norm": "developer",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "4f4fbe8449bd90feca63c631": {
+      "company_norm": "curriculum associates",
+      "title_norm": "intern engineer",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "9ec7c8501895432a40cd638c": {
+      "company_norm": "talent to opportunity",
+      "title_norm": "frontend development intern",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "e87c0cff9d0ce15d8bf9c168": {
+      "company_norm": "trueops vision",
+      "title_norm": "artificial intelligence intern fresher",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "795b34635ff181ef55103c3b": {
+      "company_norm": "talentcorp pune",
+      "title_norm": "fresher hiring production apprentice haier appliances pune",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "f18b523ccc7196b0d52bac62": {
+      "company_norm": "16 alpha",
+      "title_norm": "ai engineer intern",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "a9b6f6ded619a68db4592108": {
+      "company_norm": "neo ai",
+      "title_norm": "agentic ai intern fresher",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "5a02082eb80066fe1a261749": {
+      "company_norm": "akshix",
+      "title_norm": "odoo erp developer internship",
+      "sent_at": "2026-12-20T10:36:41.018834+00:00"
     }
   }
 }
