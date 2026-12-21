@@ -1689,6 +1689,51 @@
       "title": "Odoo ERP Developer Internship",
       "company": "AkshiX",
       "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-college-kaksha-4503606591": {
+      "title": "Software Engineer Intern",
+      "company": "College KakshA",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/python-developer-intern-at-college-kaksha-4503398962": {
+      "title": "Python Developer Intern",
+      "company": "College KakshA",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-mern-stack-at-college-kaksha-4503617243": {
+      "title": "Full Stack Developer Intern (MERN Stack)",
+      "company": "College KakshA",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://unstop.com/internships/app-developer-internship-zyoris-technologies-1875902": {
+      "title": "App Developer Internship",
+      "company": "Zyoris Technologies",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/front-end-developer-intern-at-medinex-workforce-4503377135": {
+      "title": "Front End Developer Intern",
+      "company": "MediNex Workforce",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://unstop.com/jobs/frontend-developer-shaivika-groups-1874080": {
+      "title": "Frontend Developer",
+      "company": "Shaivika Groups",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/app-developer-intern-at-criclive-in-4502836394": {
+      "title": "App Developer Intern",
+      "company": "Criclive.in",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://unstop.com/internships/app-developer-intern-momsafe-ai-1876758": {
+      "title": "App Developer Internship",
+      "company": "MomSafe AI",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/associate-genai-engineer-at-jobgether-4501418411": {
+      "title": "Associate - GenAI Engineer",
+      "company": "Jobgether",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3376,6 +3421,51 @@
       "company_norm": "akshix",
       "title_norm": "odoo erp developer internship",
       "sent_at": "2026-12-20T10:36:41.018834+00:00"
+    },
+    "b38a94c18aedcd23fb03b476": {
+      "company_norm": "college kaksha",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "2ef25891b3aa7b830994d579": {
+      "company_norm": "college kaksha",
+      "title_norm": "python developer intern",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "57d8f8965c0ab945b2ec7620": {
+      "company_norm": "college kaksha",
+      "title_norm": "full stack developer intern mern stack",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "5f378ec354bbf27b808e8d90": {
+      "company_norm": "zyoris",
+      "title_norm": "app developer internship",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "a9400121666c8379dca9df0f": {
+      "company_norm": "medinex workforce",
+      "title_norm": "front end developer intern",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "f4e1826a544fcb3f3039992f": {
+      "company_norm": "shaivika groups",
+      "title_norm": "frontend developer",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "78f2d4bbfb470a696a466250": {
+      "company_norm": "criclive in",
+      "title_norm": "app developer intern",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "e2da99c98c37223909a28c7a": {
+      "company_norm": "momsafe ai",
+      "title_norm": "app developer internship",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "89272ba2669c1fb63b4b464b": {
+      "company_norm": "jobgether",
+      "title_norm": "associate genai engineer",
+      "sent_at": "2026-12-21T03:16:04.954719+00:00"
     }
   }
 }
