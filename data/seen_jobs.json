@@ -1734,6 +1734,51 @@
       "title": "Associate - GenAI Engineer",
       "company": "Jobgether",
       "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-ndl-power-limited1797836726": {
+      "title": "Full Stack Development",
+      "company": "NDL Power Limited",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-at-ibm-4502855196": {
+      "title": "Software Developer",
+      "company": "IBM",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-sdet-next-js-react-node-js-%E2%80%93-intern-at-interviewfi-ai-4503638579": {
+      "title": "Full-Stack Developer \u2013 SDET (Next.js / React & Node.js) \u2013 Intern",
+      "company": "Interviewfi AI",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-astra-capital-4503610160": {
+      "title": "Software Engineer - Intern",
+      "company": "Astra Capital",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-intern-at-spartis-4502863115": {
+      "title": "Full Stack Engineer Intern",
+      "company": "Spartis",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/junior-full-stack-developer-mern-stack-at-prosperity-wealth-management-pvt-ltd-india-4503656438": {
+      "title": "Junior Full Stack Developer (MERN Stack)",
+      "company": "Prosperity Wealth Management Pvt. Ltd. (India)",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/junior-nodejs-developer-at-groxifi-4503635991": {
+      "title": "Junior nodejs developer",
+      "company": "Groxifi",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/backend-developer-intern-at-criclive-in-4502860423": {
+      "title": "Backend Developer Intern",
+      "company": "Criclive.in",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "https://unstop.com/jobs/junior-software-developer-in-test-apple-inc-1877330": {
+      "title": "Junior Software Developer in test",
+      "company": "Apple Inc.",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3466,6 +3511,51 @@
       "company_norm": "jobgether",
       "title_norm": "associate genai engineer",
       "sent_at": "2026-12-21T03:16:04.954719+00:00"
+    },
+    "80e8f9d9c28f60142d35cc1d": {
+      "company_norm": "ndl power",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "569eee23f4dcdffa8ef22df7": {
+      "company_norm": "ibm",
+      "title_norm": "developer",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "dcc7ec8967e101643e3f2656": {
+      "company_norm": "interviewfi ai",
+      "title_norm": "full stack developer sdet next js react node js intern",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "031703ea1e5f0f95c3e4f102": {
+      "company_norm": "astra capital",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "e1a382cd0b4d98d3727b1adb": {
+      "company_norm": "spartis",
+      "title_norm": "full stack engineer intern",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "26a5cb5dc199a211238bc54f": {
+      "company_norm": "prosperity wealth management",
+      "title_norm": "junior full stack developer mern stack",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "0035cd4ee7d551435cd76c12": {
+      "company_norm": "groxifi",
+      "title_norm": "junior nodejs developer",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "703aaea956de17d0c9bb6323": {
+      "company_norm": "criclive in",
+      "title_norm": "backend developer intern",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
+    },
+    "5a0c7d0eb35cf6b45e521229": {
+      "company_norm": "apple",
+      "title_norm": "junior developer in test",
+      "sent_at": "2026-12-21T08:43:58.833239+00:00"
     }
   }
 }

@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "event": "schedule",
+      "date_ist": "2026-12-21",
+      "timestamp_ist": "2026-12-21T14:13:58.102515+05:30",
+      "raw_scraped": 18945,
+      "unseen_after_dedup": 9554,
+      "pre_eligible": 168,
+      "final_sent": 9,
+      "high_conf_80_plus": 2,
+      "targets_met": false,
+      "waves_run": 13,
+      "sources_count": 12,
+      "duration_seconds": 9016.2,
+      "duration_str": "150m 16s"
+    },
+    {
       "event": "workflow_dispatch",
       "date_ist": "2026-12-21",
       "timestamp_ist": "2026-12-21T08:46:03.522176+05:30",
