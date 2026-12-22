@@ -1804,6 +1804,71 @@
       "title": "Junior Software Developer in test",
       "company": "Apple Inc.",
       "sent_at": "2026-12-21T11:14:50.081097+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-platform-engineer-at-datafuel-4502862257": {
+      "title": "Full-Stack & Platform Engineer",
+      "company": "Datafuel",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/mobile-app-developer-intern-ios-%2B-android-at-stealth-startup-4504878996": {
+      "title": "Mobile App Developer Intern (iOS + Android)",
+      "company": "Stealth Startup",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/engineer-intern-at-qpact-4504591976": {
+      "title": "Engineer Intern",
+      "company": "Qpact",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/mern-stack-developer-intern-react-js-node-js-mongodb-at-college-kaksha-4504033547": {
+      "title": "MERN Stack Developer Intern | React.js | Node.js | MongoDB",
+      "company": "College KakshA",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-biolab-run-4504023637": {
+      "title": "Software Engineer Intern",
+      "company": "biolab.run",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://unstop.com/internships/software-internship-ge-vernova-1869846": {
+      "title": "Software Internship",
+      "company": "GE Vernova",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://satyukt.com/jobs/Python_developer.html": {
+      "title": "Python Developer Intern",
+      "company": "Satyukt Analytics",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-at-workinvirtual-4503100355": {
+      "title": "Software Developer",
+      "company": "WorkinVirtual",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-html-css-javascript-react-at-college-kaksha-4504043129": {
+      "title": "Full Stack Web Developer Intern | HTML | CSS | JavaScript | React",
+      "company": "College KakshA",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-valuenexus-4503663629": {
+      "title": "Forward Deployed Engineer Intern",
+      "company": "ValueNexus",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://www.naukri.com/job-listings-hiring-software-engineers-fresher-experienced-both-independent-recruitment-consultant-freelancer-hyderabad-chennai-bengaluru-0-to-5-years-110323003865": {
+      "title": "Hiring Software Engineers - Fresher & Experienced Both",
+      "company": "Independent Recruitment Consultant (freelancer)",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://unstop.com/jobs/ai-engineer-extracompass-1879584": {
+      "title": "AI Engineer",
+      "company": "ExtraCompass",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/sql-server-developer-fresher-at-tekfriday-processing-solutions-pvt-ltd-4502868734": {
+      "title": "SQL Server Developer (Fresher)",
+      "company": "TekFriday Processing Solutions Pvt Ltd",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
     }
   },
   "seen_fingerprints": {
@@ -3606,6 +3671,71 @@
       "company_norm": "apple",
       "title_norm": "junior developer in test",
       "sent_at": "2026-12-21T11:14:50.081097+00:00"
+    },
+    "324b18de88f96104f25e747c": {
+      "company_norm": "datafuel",
+      "title_norm": "full stack platform engineer",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "4e59692c59ecb3dc589502ea": {
+      "company_norm": "stealth startup",
+      "title_norm": "mobile app developer intern ios android",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "d29757861e9180efe0a234ee": {
+      "company_norm": "qpact",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "e818be7024930ee6f6590809": {
+      "company_norm": "college kaksha",
+      "title_norm": "mern stack developer intern react js node js mongodb",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "d9f3738d55d6926188b27eee": {
+      "company_norm": "biolab run",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "b81a61b85d58b8249dfda78d": {
+      "company_norm": "ge vernova",
+      "title_norm": "internship",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "03f74a5246db96f81e5f784c": {
+      "company_norm": "satyukt analytics",
+      "title_norm": "python developer intern",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "5f7c0154e4dc46a239e6b470": {
+      "company_norm": "workinvirtual",
+      "title_norm": "developer",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "361f194182f2267646747469": {
+      "company_norm": "college kaksha",
+      "title_norm": "full stack web developer intern html css javascript react",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "8ffe9ce8c15757b1fa51d5e9": {
+      "company_norm": "valuenexus",
+      "title_norm": "forward deployed engineer intern",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "1625aef529f7c3b171766b06": {
+      "company_norm": "independent recruitment consultant freelancer",
+      "title_norm": "hiring engineers fresher experienced both",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "edc3f5cd6eb4fab5ce04c53d": {
+      "company_norm": "extracompass",
+      "title_norm": "ai engineer",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
+    },
+    "46d965af0358053447621d04": {
+      "company_norm": "tekfriday processing",
+      "title_norm": "sql server developer fresher",
+      "sent_at": "2026-12-22T03:15:59.880637+00:00"
     }
   }
 }
