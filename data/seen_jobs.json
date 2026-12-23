@@ -2054,6 +2054,41 @@
       "title": "Campus Growth & Analytics Internship",
       "company": "UrbanScholar Innovations",
       "sent_at": "2026-12-23T03:16:03.617728+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-android-app-development-internship-at-wevolo-services-private-limited1798000146": {
+      "title": "Android App Development",
+      "company": "WEVOLO SERVICES PRIVATE LIMITED",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/java-developer-at-hyntec-4503568419": {
+      "title": "Java Developer",
+      "company": "Hyntec",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-pharmaceutical-intern-at-aspire10x-4503579078": {
+      "title": "Software Engineer-Pharmaceutical Intern",
+      "company": "ASPIRE10X",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-krishaa-tech-innovations-4503576795": {
+      "title": "Software Engineer Intern",
+      "company": "Krishaa Tech Innovations",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/application-developer-life-sciences-intern-at-aspire10x-4503588384": {
+      "title": "Application Developer-Life Sciences-Intern",
+      "company": "ASPIRE10X",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-development-intern-at-tvl-media-4504658222": {
+      "title": "Full Stack Development Intern",
+      "company": "TVL MEDIA",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/nats-trainee-smart-automation-government-of-india-1-year-apprenticeship-program-at-clariant-4505181160": {
+      "title": "NATS Trainee- Smart Automation (Government of India 1 Year Apprenticeship Program)",
+      "company": "Clariant",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4106,6 +4141,41 @@
       "company_norm": "urbanscholar innovations",
       "title_norm": "campus growth analytics internship",
       "sent_at": "2026-12-23T03:16:03.617728+00:00"
+    },
+    "c1a2bcf8d99258a53dc7861d": {
+      "company_norm": "wevolo services",
+      "title_norm": "android app development",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "b1f5163aae1375e639ff3758": {
+      "company_norm": "hyntec",
+      "title_norm": "java developer",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "d693e1e09f291437920af6df": {
+      "company_norm": "aspire10x",
+      "title_norm": "engineer pharmaceutical intern",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "58d4b479b4ef69e1dfcf13b7": {
+      "company_norm": "krishaa innovations",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "2b3a1c5b27182f25b02bef95": {
+      "company_norm": "aspire10x",
+      "title_norm": "application developer life sciences intern",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "7dfb3b7b47e2181205dd8c14": {
+      "company_norm": "tvl media",
+      "title_norm": "full stack development intern",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
+    },
+    "b635e2faa43bbc4263670530": {
+      "company_norm": "clariant",
+      "title_norm": "nats trainee smart automation government of 1 year apprenticeship program",
+      "sent_at": "2026-12-23T08:59:29.101637+00:00"
     }
   }
 }
