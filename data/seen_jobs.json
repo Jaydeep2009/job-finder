@@ -2109,6 +2109,51 @@
       "title": "Web Application Developer-Life Sciences-Intern",
       "company": "ASPIRE10X",
       "sent_at": "2026-12-23T11:30:13.960231+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/python-developer-at-data-eminence-4504674962": {
+      "title": "Python Developer",
+      "company": "Data Eminence",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-m-s-energia-baccello-private-limited1798023656": {
+      "title": "Full Stack Development",
+      "company": "M/S ENERGIA BACCELLO PRIVATE LIMITED",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-intern-at-strategic-ventures-in-4505958417": {
+      "title": "Full Stack Engineer INTERN",
+      "company": "Strategic Ventures-in",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/junior-software-engineer-at-india-s-future-investors-money-entertainment-reality-show-4504630887": {
+      "title": "Junior Software Engineer",
+      "company": "India's Future Investors - Money Entertainment Reality Show",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/android-app-development-internship-in-pune-at-botmakers-private-limited-4506106746": {
+      "title": "Android App Development Internship in Pune",
+      "company": "BotMakers Private Limited",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/flutter-developer-intern-android-developer-at-botmakers-private-limited-4505945576": {
+      "title": "Flutter Developer Intern (Android Developer)",
+      "company": "BotMakers Private Limited",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/in-specialist-3-java-developer-sap-advisory-gurgaon-at-pwc-india-4505948226": {
+      "title": "IN_Specialist 3_Java Developer_SAP_Advisory_Gurgaon",
+      "company": "PwC India",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-internship-in-jodhpur-rajasthan-at-chirpn-it-solutions-4506105739": {
+      "title": "Software Developer Internship in Jodhpur, Rajasthan",
+      "company": "Chirpn IT Solutions",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-hil-sil-at-harman-india-4503599756": {
+      "title": "Software Engineer - HIL/SIL",
+      "company": "HARMAN India",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4216,6 +4261,51 @@
       "company_norm": "aspire10x",
       "title_norm": "web application developer life sciences intern",
       "sent_at": "2026-12-23T11:30:13.960231+00:00"
+    },
+    "b445bb7aa7ad411d6b7eacc1": {
+      "company_norm": "data eminence",
+      "title_norm": "python developer",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "9bb7b48b2947dd4786866374": {
+      "company_norm": "m s energia baccello",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "f316b71835be268a277c8ef8": {
+      "company_norm": "strategic ventures in",
+      "title_norm": "full stack engineer intern",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "c11707060a6a69c95e0d7a6b": {
+      "company_norm": "s future investors money entertainment reality show",
+      "title_norm": "junior engineer",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "129a16046af1b9abfcd64c77": {
+      "company_norm": "botmakers",
+      "title_norm": "android app development internship in pune",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "49df6291ca6886666f230339": {
+      "company_norm": "botmakers",
+      "title_norm": "flutter developer intern android developer",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "bde7fa469842a14d124a729c": {
+      "company_norm": "pwc",
+      "title_norm": "in specialist 3 java developer sap advisory gurgaon",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "7aff18cb052898a7842f4fdd": {
+      "company_norm": "chirpn it",
+      "title_norm": "developer internship in jodhpur rajasthan",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
+    },
+    "e98c08e6f8d2ea39fd6e783c": {
+      "company_norm": "harman",
+      "title_norm": "engineer hil sil",
+      "sent_at": "2026-12-24T03:15:59.850615+00:00"
     }
   }
 }
