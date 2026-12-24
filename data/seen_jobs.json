@@ -2155,30 +2155,45 @@
       "company": "HARMAN India",
       "sent_at": "2026-12-24T03:15:59.850615+00:00"
     },
-    "https://in.linkedin.com/jobs/view/software-engineer-at-seceon-inc-4504601078": {
-      "title": "Software Engineer",
-      "company": "Seceon Inc.",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-synexos-4504211179": {
+      "title": "Full Stack Developer Intern",
+      "company": "SynexOS",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
     "https://in.linkedin.com/jobs/view/backend-developer-intern-%E2%80%93-python-api-development-at-college-kaksha-4504957775": {
       "title": "Backend Developer Intern \u2013 Python & API Development",
       "company": "College KakshA",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
-    "https://www.naukri.com/job-listings-apprenticeship-trainee-chakan-pune-maharashtra-talentcorp-solutions-pune-thane-pune-ahmednagar-0-to-1-years-141126014255": {
-      "title": "Walk-in || Apprenticeship Trainee - Chakan Pune Maharashtra",
-      "company": "Talentcorp Solutions Pune",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-dss-solutions-4504202151": {
+      "title": "Software Engineer Intern",
+      "company": "DSS Solutions",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
-    "https://in.linkedin.com/jobs/view/junior-applied-ai-engineer-at-instavision-inc-4504955907": {
-      "title": "Junior Applied AI Engineer",
-      "company": "InstaVision Inc",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+    "https://internshala.com/internship/detail/full-stack-development-internship-in-ahmedabad-at-roima-intelligence-india-pvt-ltd1798098130": {
+      "title": "Full Stack Development",
+      "company": "Roima Intelligence India Pvt Ltd",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/genai-intern-at-ppstack-4504978587": {
+      "title": "GenAI intern",
+      "company": "PPStack",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/ai-engineer-intern-at-mysivi-yc-w22-4504973757": {
+      "title": "AI Engineer Intern",
+      "company": "MySivi (YC W22)",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "https://www.naukri.com/job-listings-ca-fresher-bangalore-immeditae-joiner-manning-consulting-bengaluru-0-to-5-years-241226018795": {
+      "title": "CA Fresher || Bangalore || Immeditae Joiner",
+      "company": "Manning Consulting",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
     "https://www.naukri.com/job-listings-apprenticeship-program-production-assembly-ashok-leyland-talentpro-kolkata-tirupati-chennai-0-to-1-years-191126031937": {
       "title": "Apprenticeship Program | Production & Assembly | Ashok Leyland",
       "company": "TalentPro",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4332,30 +4347,45 @@
       "title_norm": "engineer hil sil",
       "sent_at": "2026-12-24T03:15:59.850615+00:00"
     },
-    "126291a27a7c6068228b98b4": {
-      "company_norm": "seceon",
-      "title_norm": "engineer",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+    "b56acb0f6c31af566347270c": {
+      "company_norm": "synexos",
+      "title_norm": "full stack developer intern",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
     "5bd144b30a671cd3a081b85a": {
       "company_norm": "college kaksha",
       "title_norm": "backend developer intern python api development",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
-    "2458751088652f7ba137f694": {
-      "company_norm": "talentcorp pune",
-      "title_norm": "walk in apprenticeship trainee chakan pune maharashtra",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+    "1bddbddada0eaa1305a8fb81": {
+      "company_norm": "dss",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
-    "46bc9cdedd5048c7506df81d": {
-      "company_norm": "instavision",
-      "title_norm": "junior applied ai engineer",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+    "deb435f2f24ad178ae9646a4": {
+      "company_norm": "roima intelligence",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "7cb4675b21840e55a2b67431": {
+      "company_norm": "ppstack",
+      "title_norm": "genai intern",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "380128d39c7734ffb4985cc9": {
+      "company_norm": "mysivi yc w22",
+      "title_norm": "ai engineer intern",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "992e15641e25e0c5bf4f0ac5": {
+      "company_norm": "manning consulting",
+      "title_norm": "ca fresher bangalore immeditae joiner",
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     },
     "ea9222930bb3f82c3f216ee7": {
       "company_norm": "talentpro",
       "title_norm": "apprenticeship program production assembly ashok leyland",
-      "sent_at": "2026-12-24T09:10:26.713106+00:00"
+      "sent_at": "2026-12-24T11:38:13.297653+00:00"
     }
   }
 }
