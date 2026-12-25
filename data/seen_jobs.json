@@ -2194,6 +2194,31 @@
       "title": "Apprenticeship Program | Production & Assembly | Ashok Leyland",
       "company": "TalentPro",
       "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-004-at-cisco-4506173142": {
+      "title": "Software Engineer (004)",
+      "company": "Cisco",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-at-vertex-encrypt-4504229337": {
+      "title": "Software Engineer",
+      "company": "Vertex Encrypt",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-intern-at-reorbit-4504242024": {
+      "title": "Software Intern",
+      "company": "ReOrbit",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/frontend-developer-intern-at-xander-continental-llp-4504988748": {
+      "title": "Frontend Developer Intern",
+      "company": "Xander Continental LLP",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/data-engineer-apprentice-at-crowe-capabilities-center-%E2%80%93-india-4506300482": {
+      "title": "Data Engineer Apprentice",
+      "company": "Crowe Capabilities Center \u2013 India",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4386,6 +4411,31 @@
       "company_norm": "talentpro",
       "title_norm": "apprenticeship program production assembly ashok leyland",
       "sent_at": "2026-12-24T11:38:13.297653+00:00"
+    },
+    "d939da55f7a22764e7b790d1": {
+      "company_norm": "cisco",
+      "title_norm": "engineer 004",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "610862be8ff5e26d60deddf6": {
+      "company_norm": "vertex encrypt",
+      "title_norm": "engineer",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "418cb07995aa66cd80f6a38a": {
+      "company_norm": "reorbit",
+      "title_norm": "intern",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "b0ba720c8c4fd268d4552bdb": {
+      "company_norm": "xander continental llp",
+      "title_norm": "frontend developer intern",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
+    },
+    "f73418af0a390005adf26449": {
+      "company_norm": "crowe capabilities center",
+      "title_norm": "data engineer apprentice",
+      "sent_at": "2026-12-25T03:15:56.869562+00:00"
     }
   }
 }
