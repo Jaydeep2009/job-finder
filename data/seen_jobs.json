@@ -2290,40 +2290,45 @@
       "company": "Criclive.in",
       "sent_at": "2026-12-26T03:15:54.388858+00:00"
     },
+    "https://in.linkedin.com/jobs/view/software-developer-at-workgraph-4505291349": {
+      "title": "Software Developer",
+      "company": "WorkGraph",
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
+    },
     "https://in.linkedin.com/jobs/view/software-engineer-web-application-development-at-cyvica-foundation-4504249674": {
       "title": "Software Engineer - Web & Application Development",
       "company": "Cyvica Foundation",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "https://in.linkedin.com/jobs/view/software-developer-intern-full-stack-ai-at-sell-front-4489706132": {
       "title": "Software Developer Intern (Full-Stack & AI)",
       "company": "Sell Front",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "https://in.linkedin.com/jobs/view/associate-software-engineer-at-miamin-systems-4504299100": {
       "title": "Associate Software Engineer",
       "company": "Miamin Systems",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "https://unstop.com/internships/artifical-inteligence-intern-inlighnx-global-pvt-ltd-1884992": {
       "title": "Artifical Inteligence Intern (Fresher - Remote)",
       "company": "InLighnX Global Pvt. Ltd.",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
+    },
+    "https://unstop.com/internships/aiml-engineer-internship-inlighnx-global-pvt-ltd-1891961": {
+      "title": "AI/ML Engineer Internship",
+      "company": "InLighnX Global Pvt. Ltd.",
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "https://unstop.com/internships/machine-learning-internship-inlighnx-global-pvt-ltd-1885003": {
       "title": "Machine Learning  Intern ( Fresher)",
       "company": "InLighnX Global Pvt. Ltd.",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
-    "https://www.naukri.com/job-listings-ipqa-trainee-fresher-renown-pharmaceuticals-vadodara-0-to-1-years-261226003994": {
-      "title": "IPQA Trainee (Fresher)",
-      "company": "Renown Pharmaceuticals",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/ai-agent-engineer-intern-at-lexsi-labs-4505286199": {
-      "title": "AI Agent Engineer Intern",
-      "company": "Lexsi Labs",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+    "https://www.naukri.com/job-listings-start-your-career-with-top-mnc-international-voice-fresher-welcome-rivera-manpower-services-bengaluru-0-to-0-years-261226005344": {
+      "title": "Start Your Career With top MNC / International Voice / Fresher Welcome",
+      "company": "Rivera Manpower Services",
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4612,40 +4617,45 @@
       "title_norm": "full stack web developer intern",
       "sent_at": "2026-12-26T03:15:54.388858+00:00"
     },
+    "b805b2c85c6ec7d892bdc1e9": {
+      "company_norm": "workgraph",
+      "title_norm": "developer",
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
+    },
     "50f52c832c23b71ea3bcd760": {
       "company_norm": "cyvica foundation",
       "title_norm": "engineer web application development",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "0fcd40d92b5303aecad9a950": {
       "company_norm": "sell front",
       "title_norm": "developer intern full stack ai",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "6fbb375c2ff0e5f6a6d38492": {
       "company_norm": "miamin systems",
       "title_norm": "associate engineer",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "8a4e068e6a8412fbd928eb95": {
       "company_norm": "inlighnx global",
       "title_norm": "artifical inteligence intern fresher remote",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
+    },
+    "a731533e3192ab9787a1ed3b": {
+      "company_norm": "inlighnx global",
+      "title_norm": "ai ml engineer internship",
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
     "702974da4bb00c6af2a5dacc": {
       "company_norm": "inlighnx global",
       "title_norm": "machine learning intern fresher",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     },
-    "0269a19d37c72aa4e6d9f47f": {
-      "company_norm": "renown pharmaceuticals",
-      "title_norm": "ipqa trainee fresher",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
-    },
-    "9814a7b417727833d48bb6f5": {
-      "company_norm": "lexsi labs",
-      "title_norm": "ai agent engineer intern",
-      "sent_at": "2026-12-26T09:05:10.778165+00:00"
+    "8a1150712b186c9a046913b6": {
+      "company_norm": "rivera manpower services",
+      "title_norm": "start your career with top mnc international voice fresher welcome",
+      "sent_at": "2026-12-26T11:35:51.029235+00:00"
     }
   }
 }
