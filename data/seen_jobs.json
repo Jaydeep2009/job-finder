@@ -2259,6 +2259,36 @@
       "title": "Junior Applied AI Engineer",
       "company": "InstaVision Inc",
       "sent_at": "2026-12-25T11:55:53.572581+00:00"
+    },
+    "https://internshala.com/internship/detail/part-time-full-stack-development-internship-in-mumbai-at-brand-buzzers1798211470": {
+      "title": "Full Stack Development",
+      "company": "Brand Buzzers",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/associate-forward-deployed-engineer-claude-full-stack-ai-mumbai-0-3yrs-at-vh-consulting-india-4506360177": {
+      "title": "Associate Forward Deployed Engineer (Claude & Full-Stack AI) - Mumbai - 0-3Yrs",
+      "company": "VH Consulting India",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/product-engineering-intern-at-arr%C3%A9-4504260752": {
+      "title": "Product Engineering Intern",
+      "company": "Arr\u00e9",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "https://unstop.com/internships/full-stack-developer-internship-algoforce-ai-1889455": {
+      "title": "Full Stack Developer Internship",
+      "company": "AlgoForce AI",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/embedded-systems-engineer-intern-at-shift-solutions-ltd-4505237596": {
+      "title": "Embedded Systems Engineer Intern",
+      "company": "Shift Solutions Ltd",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-criclive-in-4504274586": {
+      "title": "Full-stack Web Developer Intern",
+      "company": "Criclive.in",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4516,6 +4546,36 @@
       "company_norm": "instavision",
       "title_norm": "junior applied ai engineer",
       "sent_at": "2026-12-25T11:55:53.572581+00:00"
+    },
+    "6cfcea4ff948bf971fd72b88": {
+      "company_norm": "brand buzzers",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "fbac6f36689fa831708b7d66": {
+      "company_norm": "vh consulting",
+      "title_norm": "associate forward deployed engineer claude full stack ai mumbai 0 3yrs",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "05f10355b9059deafe0bc047": {
+      "company_norm": "arr",
+      "title_norm": "product engineering intern",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "649c38d62104e61791ba9f91": {
+      "company_norm": "algoforce ai",
+      "title_norm": "full stack developer internship",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "cb9a815c096f943bff1225c2": {
+      "company_norm": "shift",
+      "title_norm": "embedded systems engineer intern",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
+    },
+    "4b7003ccc03f43d711362ec1": {
+      "company_norm": "criclive in",
+      "title_norm": "full stack web developer intern",
+      "sent_at": "2026-12-26T03:15:54.388858+00:00"
     }
   }
 }
