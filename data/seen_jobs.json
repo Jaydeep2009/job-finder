@@ -2349,6 +2349,21 @@
       "title": "Student Campus Ambassador",
       "company": "Internzvalley",
       "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/intern-ai-python-react-at-geo-vibe-4506610974": {
+      "title": "Intern - AI Python React",
+      "company": "GEO Vibe",
+      "sent_at": "2026-12-27T08:58:34.140351+00:00"
+    },
+    "https://unstop.com/internships/full-stack-developer-cognirex-solutions-1892934": {
+      "title": "Full Stack Developer",
+      "company": "Cognirex Solutions",
+      "sent_at": "2026-12-27T08:58:34.140351+00:00"
+    },
+    "https://www.naukri.com/job-listings-trainee-research-associate-fresher-msc-organic-chemistry-jubilant-pharmova-bengaluru-0-to-0-years-111126035316": {
+      "title": "Trainee Research Associate (Fresher - MSc Organic Chemistry)",
+      "company": "Jubilant Pharmova",
+      "sent_at": "2026-12-27T08:58:34.140351+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4696,6 +4711,21 @@
       "company_norm": "internzvalley",
       "title_norm": "student campus ambassador",
       "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "e8c87bc1c28aacac10c1bd4e": {
+      "company_norm": "geo vibe",
+      "title_norm": "intern ai python react",
+      "sent_at": "2026-12-27T08:58:34.140351+00:00"
+    },
+    "d8dc56bdec42aa6f457e1cc5": {
+      "company_norm": "cognirex",
+      "title_norm": "full stack developer",
+      "sent_at": "2026-12-27T08:58:34.140351+00:00"
+    },
+    "d47df1995cd4347b87fd3ae6": {
+      "company_norm": "jubilant pharmova",
+      "title_norm": "trainee research associate fresher msc organic chemistry",
+      "sent_at": "2026-12-27T08:58:34.140351+00:00"
     }
   }
 }

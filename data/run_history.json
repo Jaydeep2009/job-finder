@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "event": "schedule",
+      "date_ist": "2026-12-27",
+      "timestamp_ist": "2026-12-27T14:28:33.041219+05:30",
+      "raw_scraped": 19014,
+      "unseen_after_dedup": 9279,
+      "pre_eligible": 162,
+      "final_sent": 3,
+      "high_conf_80_plus": 1,
+      "targets_met": false,
+      "waves_run": 13,
+      "sources_count": 12,
+      "duration_seconds": 9019.5,
+      "duration_str": "150m 19s"
+    },
+    {
       "event": "workflow_dispatch",
       "date_ist": "2026-12-27",
       "timestamp_ist": "2026-12-27T08:46:14.544610+05:30",
@@ -425,16 +440,6 @@
       "sources_count": 11,
       "duration_seconds": 1921.5,
       "duration_str": "32m 1s"
-    },
-    {
-      "timestamp_ist": "2026-12-11T22:37:44.552437+05:30",
-      "raw_scraped": 9514,
-      "unseen_after_dedup": 7406,
-      "pre_eligible": 163,
-      "final_sent": 38,
-      "sources_count": 11,
-      "duration_seconds": 646.0,
-      "duration_str": "10m 46s"
     }
   ]
 }
