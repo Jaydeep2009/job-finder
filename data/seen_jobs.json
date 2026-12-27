@@ -2329,6 +2329,26 @@
       "title": "Start Your Career With top MNC / International Voice / Fresher Welcome",
       "company": "Rivera Manpower Services",
       "sent_at": "2026-12-26T11:35:51.029235+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-india-s-future-investors-money-entertainment-reality-show-4505297240": {
+      "title": "Software Engineer Intern",
+      "company": "India's Future Investors - Money Entertainment Reality Show",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898": {
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/backend-developer-fresher-at-mailermen-4505500016": {
+      "title": "Backend Developer (Fresher)",
+      "company": "MailerMen",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "https://unstop.com/internships/student-campus-ambassador-internzvalley-1892397": {
+      "title": "Student Campus Ambassador",
+      "company": "Internzvalley",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4656,6 +4676,26 @@
       "company_norm": "rivera manpower services",
       "title_norm": "start your career with top mnc international voice fresher welcome",
       "sent_at": "2026-12-26T11:35:51.029235+00:00"
+    },
+    "4f5834eb066000bc6d73189e": {
+      "company_norm": "s future investors money entertainment reality show",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "415b01b1e3cb68dc223baeba": {
+      "company_norm": "circuithub",
+      "title_norm": "engineer operations research",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "374e02d1b9b6dfc2cad38809": {
+      "company_norm": "mailermen",
+      "title_norm": "backend developer fresher",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
+    },
+    "867bab9b28f95bea0bbc09d7": {
+      "company_norm": "internzvalley",
+      "title_norm": "student campus ambassador",
+      "sent_at": "2026-12-27T03:16:15.530412+00:00"
     }
   }
 }
