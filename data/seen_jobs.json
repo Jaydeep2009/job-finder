@@ -2385,45 +2385,60 @@
       "company": "Bildx AI",
       "sent_at": "2026-12-28T03:15:54.095273+00:00"
     },
-    "https://in.linkedin.com/jobs/view/full-stack-development-intern-at-aescion-4505552817": {
-      "title": "Full Stack Development Intern",
-      "company": "AESCION",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-at-deepkore-4505581086": {
+      "title": "Full Stack Engineer",
+      "company": "deepkore",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "https://in.linkedin.com/jobs/view/quantitative-developer-intern-at-alphafoundry-llp-4505544546": {
       "title": "Quantitative Developer Intern",
       "company": "Alphafoundry LLP",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-development-engineer-sde-at-cargoclave-4504418336": {
+      "title": "Software Development Engineer (SDE)",
+      "company": "CargoClave",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "https://in.linkedin.com/jobs/view/associate-ai-engineer-at-recruitbots-ai-4505518221": {
       "title": "Associate AI Engineer",
       "company": "RecruitBots AI",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/junior-backend-engineer-at-bemi-prime-4505570059": {
+      "title": "Junior Backend Engineer",
+      "company": "BEMI PRIME",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/backend-developer-python-microservices-at-talentmatics-4505549933": {
+      "title": "Backend Developer (Python & Microservices)",
+      "company": "Talentmatics",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "https://in.linkedin.com/jobs/view/frontend-developer-at-omygon-4504760101": {
       "title": "Frontend Developer",
       "company": "Omygon",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/junior-software-engineer-at-peacock-wholesale-io-4504769947": {
-      "title": "Junior Software Engineer",
-      "company": "Peacock Wholesale io",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
-    },
-    "https://www.naukri.com/job-listings-apprentice-trainee-narayana-health-nh-bengaluru-0-to-1-years-261126018704": {
-      "title": "Apprentice Trainee",
-      "company": "Narayana Health (NH)",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/mobile-application-developer-at-sif360-4504244890": {
-      "title": "Mobile Application Developer",
-      "company": "SIF360",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505550704": {
       "title": "AI & Prompt Engineering Intern | Generative AI | Prompt Design | AI Tools",
       "company": "College KakshA",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/mobile-application-developer-at-sif360-4504244890": {
+      "title": "Mobile Application Developer",
+      "company": "SIF360",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/junior-software-engineer-at-peacock-wholesale-io-4504769947": {
+      "title": "Junior Software Engineer",
+      "company": "Peacock Wholesale io",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-fresher-at-mailermen-4505572567": {
+      "title": "Full Stack Developer (Fresher)",
+      "company": "MailerMen",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4807,45 +4822,60 @@
       "title_norm": "full stack ai developer intern",
       "sent_at": "2026-12-28T03:15:54.095273+00:00"
     },
-    "a376b72926db68435ed8e5d9": {
-      "company_norm": "aescion",
-      "title_norm": "full stack development intern",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+    "8e07ba85f8c9e9bb975f6e0d": {
+      "company_norm": "deepkore",
+      "title_norm": "full stack engineer",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "2d444600a9a2362d00d55e0a": {
       "company_norm": "alphafoundry llp",
       "title_norm": "quantitative developer intern",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "00c7d72d0bcbf148079dc276": {
+      "company_norm": "cargoclave",
+      "title_norm": "development engineer sde",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "8ad1248ac7aac05c065dec89": {
       "company_norm": "recruitbots ai",
       "title_norm": "associate ai engineer",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "66cf7fd355cb0ac221054746": {
+      "company_norm": "bemi prime",
+      "title_norm": "junior backend engineer",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "7710dd0af0ca196e30a20ed9": {
+      "company_norm": "talentmatics",
+      "title_norm": "backend developer python microservices",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "67809592c213e1bfd4969b87": {
       "company_norm": "omygon",
       "title_norm": "frontend developer",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
-    },
-    "ebeb20be76c8ede4f3f9ad51": {
-      "company_norm": "peacock wholesale io",
-      "title_norm": "junior engineer",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
-    },
-    "76a50e78e55d5af526029331": {
-      "company_norm": "narayana health nh",
-      "title_norm": "apprentice trainee",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
-    },
-    "3ac8f1f30490cf24e43edf57": {
-      "company_norm": "sif360",
-      "title_norm": "mobile application developer",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     },
     "3cdba289d00ef4494816ec55": {
       "company_norm": "college kaksha",
       "title_norm": "ai prompt engineering intern generative ai prompt design ai tools",
-      "sent_at": "2026-12-28T09:50:44.689764+00:00"
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "3ac8f1f30490cf24e43edf57": {
+      "company_norm": "sif360",
+      "title_norm": "mobile application developer",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "ebeb20be76c8ede4f3f9ad51": {
+      "company_norm": "peacock wholesale io",
+      "title_norm": "junior engineer",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "edb11e026ac6469c347aa0d6": {
+      "company_norm": "mailermen",
+      "title_norm": "full stack developer fresher",
+      "sent_at": "2026-12-28T12:21:36.054755+00:00"
     }
   }
 }
