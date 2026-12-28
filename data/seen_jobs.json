@@ -2364,6 +2364,26 @@
       "title": "Trainee Research Associate (Fresher - MSc Organic Chemistry)",
       "company": "Jubilant Pharmova",
       "sent_at": "2026-12-27T11:29:23.757020+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-salesforce-sap-ms-dynamics-at-salesforcepartners-4505541185": {
+      "title": "Software Engineer Intern - Salesforce , SAP, MS dynamics",
+      "company": "SalesforcePartners",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-backend-development-internship-at-infinexa-learning-solutions-private-limited1798401163": {
+      "title": "Backend Development",
+      "company": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/intern-ui-developer-react-next-at-geo-vibe-4506629271": {
+      "title": "Intern - UI Developer React Next",
+      "company": "GEO Vibe",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-4506655273": {
+      "title": "Full-Stack AI Developer Intern",
+      "company": "Bildx AI",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4726,6 +4746,26 @@
       "company_norm": "jubilant pharmova",
       "title_norm": "trainee research associate fresher msc organic chemistry",
       "sent_at": "2026-12-27T11:29:23.757020+00:00"
+    },
+    "94519e5806cff4a661f3a0d2": {
+      "company_norm": "salesforcepartners",
+      "title_norm": "engineer intern salesforce sap ms dynamics",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
+    },
+    "6d02e6db9a4e6a3fdffb4bda": {
+      "company_norm": "infinexa learning",
+      "title_norm": "backend development",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
+    },
+    "c7ed111adebe020b1a5c3e17": {
+      "company_norm": "geo vibe",
+      "title_norm": "intern ui developer react next",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
+    },
+    "6493c1a0e447b03d4f51f97b": {
+      "company_norm": "bildx ai",
+      "title_norm": "full stack ai developer intern",
+      "sent_at": "2026-12-28T03:15:54.095273+00:00"
     }
   }
 }
