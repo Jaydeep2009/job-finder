@@ -2479,6 +2479,11 @@
       "title": "Full Stack Development Internship",
       "company": "Internship Mela",
       "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499": {
+      "title": "Software Engineer Intern",
+      "company": "Bluebex",
+      "sent_at": "2026-12-29T10:08:32.633000+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4956,6 +4961,11 @@
       "company_norm": "internship mela",
       "title_norm": "full stack development internship",
       "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "3c0493c123b50bc3efb3cb33": {
+      "company_norm": "bluebex",
+      "title_norm": "engineer intern",
+      "sent_at": "2026-12-29T10:08:32.633000+00:00"
     }
   }
 }
