@@ -2483,7 +2483,17 @@
     "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499": {
       "title": "Software Engineer Intern",
       "company": "Bluebex",
-      "sent_at": "2026-12-29T10:08:32.633000+00:00"
+      "sent_at": "2026-12-29T12:39:13.641325+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-at-infor-4505057919": {
+      "title": "Software Engineer",
+      "company": "Infor",
+      "sent_at": "2026-12-29T12:39:13.641325+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/php-full-stack-web-developer-intern-non-paid-at-codentix-tech-llp-4505079046": {
+      "title": "PHP- Full Stack Web Developer  Intern- NON PAID",
+      "company": "Codentix Tech LLP",
+      "sent_at": "2026-12-29T12:39:13.641325+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4965,7 +4975,17 @@
     "3c0493c123b50bc3efb3cb33": {
       "company_norm": "bluebex",
       "title_norm": "engineer intern",
-      "sent_at": "2026-12-29T10:08:32.633000+00:00"
+      "sent_at": "2026-12-29T12:39:13.641325+00:00"
+    },
+    "9520a165d89fd1338aa047b0": {
+      "company_norm": "infor",
+      "title_norm": "engineer",
+      "sent_at": "2026-12-29T12:39:13.641325+00:00"
+    },
+    "a95e9ac53291cebe38bb5f8f": {
+      "company_norm": "codentix llp",
+      "title_norm": "php full stack web developer intern non paid",
+      "sent_at": "2026-12-29T12:39:13.641325+00:00"
     }
   }
 }
