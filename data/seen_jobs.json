@@ -2439,6 +2439,46 @@
       "title": "Full Stack Developer (Fresher)",
       "company": "MailerMen",
       "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-web-developer-at-dexterz-technology-4505579682": {
+      "title": "Full Stack Web Developer",
+      "company": "Dexterz Technology",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/java-developer-at-india-s-future-investors-money-entertainment-reality-show-4505511303": {
+      "title": "Java Developer",
+      "company": "India's Future Investors - Money Entertainment Reality Show",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-4505580553": {
+      "title": "Intern - Full stack Development",
+      "company": "Brick & Bolt",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://internshala.com/internship/detail/cloud-engineer-internship-in-noida-at-wissenhive1798460928": {
+      "title": "Cloud Engineer",
+      "company": "Wissenhive",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://unstop.com/internships/aiml-engineer-internship-meritixlabsai-1896052": {
+      "title": "AI/ML Engineer Internship",
+      "company": "Meritixlabs.ai",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/frontend-developer-intern-at-dexterz-technology-4505583425": {
+      "title": "Frontend Developer Intern",
+      "company": "Dexterz Technology",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278": {
+      "title": "AI-Forward Analytics Engineer Internship",
+      "company": "Acadia",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "https://unstop.com/internships/full-stack-development-internship-internship-mela-1897975": {
+      "title": "Full Stack Development Internship",
+      "company": "Internship Mela",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4876,6 +4916,46 @@
       "company_norm": "mailermen",
       "title_norm": "full stack developer fresher",
       "sent_at": "2026-12-28T12:21:36.054755+00:00"
+    },
+    "af66a4d109ff671db47032f4": {
+      "company_norm": "dexterz technology",
+      "title_norm": "full stack web developer",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "42b114d2af4cb2bc73d65ec7": {
+      "company_norm": "s future investors money entertainment reality show",
+      "title_norm": "java developer",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "04f24b6259e9003f01389883": {
+      "company_norm": "brick bolt",
+      "title_norm": "intern full stack development",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "496862641ffd4ca04d107c41": {
+      "company_norm": "wissenhive",
+      "title_norm": "cloud engineer",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "bf8b701edad58bf70c9430e5": {
+      "company_norm": "meritixlabs ai",
+      "title_norm": "ai ml engineer internship",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "23481c39c7565270c0be8b33": {
+      "company_norm": "dexterz technology",
+      "title_norm": "frontend developer intern",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "036bb3c28caca2a184e80b0c": {
+      "company_norm": "acadia",
+      "title_norm": "ai forward analytics engineer internship",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
+    },
+    "077d5be0bc598fbd06180550": {
+      "company_norm": "internship mela",
+      "title_norm": "full stack development internship",
+      "sent_at": "2026-12-29T03:27:44.397569+00:00"
     }
   }
 }
