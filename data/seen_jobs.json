@@ -2494,6 +2494,41 @@
       "title": "PHP- Full Stack Web Developer  Intern- NON PAID",
       "company": "Codentix Tech LLP",
       "sent_at": "2026-12-29T12:39:13.641325+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-at-india-s-future-investors-money-entertainment-reality-show-4505837226": {
+      "title": "Software Developer",
+      "company": "India's Future Investors - Money Entertainment Reality Show",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-developer-internship-at-bharat-academix-4505095204": {
+      "title": "Full Stack Developer Internship",
+      "company": "BHARAT ACADEMIX",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "https://rezifi.com/careers/remote-full-stack-developer-fresher": {
+      "title": "Full Stack Developer Fresher",
+      "company": "Rezifi",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-i-at-equifax-4506221168": {
+      "title": "Software Engineer I",
+      "company": "Equifax",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/junior-ai-engineers-at-idwteam-4507018260": {
+      "title": "JUNIOR AI ENGINEERS",
+      "company": "iDWTeam",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "https://www.universalstreamsolution.com/career": {
+      "title": "Python Developer Intern",
+      "company": "Universal Stream Solution LLC",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-at-lseg-4506215434": {
+      "title": "Software Engineer",
+      "company": "LSEG",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
     }
   },
   "seen_fingerprints": {
@@ -4986,6 +5021,41 @@
       "company_norm": "codentix llp",
       "title_norm": "php full stack web developer intern non paid",
       "sent_at": "2026-12-29T12:39:13.641325+00:00"
+    },
+    "978edfe83577d24f9661e564": {
+      "company_norm": "s future investors money entertainment reality show",
+      "title_norm": "developer",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "a191b77b37c8946ea6ac5c35": {
+      "company_norm": "bharat academix",
+      "title_norm": "full stack developer internship",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "0eec4be65b953fb8b0246f1f": {
+      "company_norm": "rezifi",
+      "title_norm": "full stack developer fresher",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "3de52040843984f3b75e9698": {
+      "company_norm": "equifax",
+      "title_norm": "engineer i",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "d3636ee2e77c29437115cf59": {
+      "company_norm": "idwteam",
+      "title_norm": "junior ai engineers",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "a637d1dcf4716b33865678e9": {
+      "company_norm": "universal stream solution",
+      "title_norm": "python developer intern",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
+    },
+    "7c69d302d20f466a17dde4f7": {
+      "company_norm": "lseg",
+      "title_norm": "engineer",
+      "sent_at": "2026-12-30T03:13:16.529840+00:00"
     }
   }
 }
