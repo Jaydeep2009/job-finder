@@ -2530,30 +2530,30 @@
       "company": "LSEG",
       "sent_at": "2026-12-30T03:13:16.529840+00:00"
     },
-    "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-keizer-technologies-4505357366": {
-      "title": "Full Stack Developer Intern",
-      "company": "Keizer Technologies",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-at-legal-experts-ai-4505356304": {
-      "title": "Software Engineer",
-      "company": "Legal Experts AI",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
-    },
     "https://in.linkedin.com/jobs/view/junior-java-developer-at-india-s-future-investors-money-entertainment-reality-show-4506286622": {
       "title": "Junior Java Developer",
       "company": "India's Future Investors - Money Entertainment Reality Show",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-future-investors-money-entertainment-reality-show-4506231059": {
+      "title": "Software Developer Internship",
+      "company": "India's Future Investors - Money Entertainment Reality Show",
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
     },
     "https://in.linkedin.com/jobs/view/software-engineer-i-at-engradar-4507352073": {
       "title": "Software Engineer I",
       "company": "EngRadar",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
     },
-    "https://in.linkedin.com/jobs/view/unity-game-developer-intern-at-serenico-labs-4506292800": {
-      "title": "Unity Game Developer Intern",
-      "company": "Serenico Labs",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
+    "https://in.linkedin.com/jobs/view/java-developer-intern-at-teeoff-technologies-4505361596": {
+      "title": "Java Developer Intern",
+      "company": "Teeoff Technologies",
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
+    },
+    "https://unstop.com/internships/web-developer-internship-internship-mela-1903976": {
+      "title": "Web Developer Internship",
+      "company": "Internship Mela",
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
     }
   },
   "seen_fingerprints": {
@@ -5082,30 +5082,30 @@
       "title_norm": "engineer",
       "sent_at": "2026-12-30T03:13:16.529840+00:00"
     },
-    "e07517bc8f9c3ec3db0235e6": {
-      "company_norm": "keizer",
-      "title_norm": "full stack developer intern",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
-    },
-    "8a5dd70ccedfb57d522fc098": {
-      "company_norm": "legal experts ai",
-      "title_norm": "engineer",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
-    },
     "4147acc3e6dd3fa0741d177b": {
       "company_norm": "s future investors money entertainment reality show",
       "title_norm": "junior java developer",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
+    },
+    "86a96c4dee8a05ea5cacee06": {
+      "company_norm": "s future investors money entertainment reality show",
+      "title_norm": "developer internship",
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
     },
     "85ad198a25e0d30028c1c30d": {
       "company_norm": "engradar",
       "title_norm": "engineer i",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
     },
-    "9c8d822dd35c0bedab358d58": {
-      "company_norm": "serenico labs",
-      "title_norm": "unity game developer intern",
-      "sent_at": "2026-12-30T09:41:17.415297+00:00"
+    "416bbbd921352b2cb3205ac0": {
+      "company_norm": "teeoff",
+      "title_norm": "java developer intern",
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
+    },
+    "09cdfff93eda58bcc2b09a2f": {
+      "company_norm": "internship mela",
+      "title_norm": "web developer internship",
+      "sent_at": "2026-12-30T12:12:16.884944+00:00"
     }
   }
 }
