@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "event": "workflow_dispatch",
+      "date_ist": "2026-12-31",
+      "timestamp_ist": "2026-12-31T08:46:12.394015+05:30",
+      "raw_scraped": 17486,
+      "unseen_after_dedup": 9197,
+      "pre_eligible": 179,
+      "final_sent": 7,
+      "high_conf_80_plus": 2,
+      "targets_met": false,
+      "waves_run": 11,
+      "sources_count": 12,
+      "duration_seconds": 9029.3,
+      "duration_str": "150m 29s"
+    },
+    {
       "event": "schedule",
       "date_ist": "2026-12-30",
       "timestamp_ist": "2026-12-30T17:42:16.226776+05:30",
@@ -434,21 +449,6 @@
       "sources_count": 12,
       "duration_seconds": 9016.3,
       "duration_str": "150m 16s"
-    },
-    {
-      "event": "schedule",
-      "date_ist": "2026-12-16",
-      "timestamp_ist": "2026-12-16T06:21:09.355022+05:30",
-      "raw_scraped": 19491,
-      "unseen_after_dedup": 9603,
-      "pre_eligible": 195,
-      "final_sent": 22,
-      "high_conf_80_plus": 6,
-      "targets_met": false,
-      "waves_run": 13,
-      "sources_count": 12,
-      "duration_seconds": 9015.5,
-      "duration_str": "150m 15s"
     }
   ]
 }

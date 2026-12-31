@@ -2554,6 +2554,41 @@
       "title": "Web Developer Internship",
       "company": "Internship Mela",
       "sent_at": "2026-12-30T12:12:16.884944+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-apixtec1798631520": {
+      "title": "Full Stack Development",
+      "company": "ApixTec",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://internshala.com/internship/detail/trainee-full-stack-developer-internship-in-pune-at-creasophere-tech-private-limited-sigma-value1798636208": {
+      "title": "Trainee Full Stack Developer",
+      "company": "Creasophere Tech Private Limited (Sigma Value)",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304": {
+      "title": "SDE Intern \u2013 Backend & AI Engineering",
+      "company": "Plum",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-at-zeepty-4506538065": {
+      "title": "Software Engineer",
+      "company": "Zeepty",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578": {
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://unstop.com/internships/mern-stack-engineer-internship-vforever-1904161": {
+      "title": "MERN Stack Engineer Internship",
+      "company": "Vforever",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-development-internship-in-mumbai-at-quick-alert-ai-4507544303": {
+      "title": "Full Stack Development Internship in Mumbai",
+      "company": "Quick Alert Ai",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
     }
   },
   "seen_fingerprints": {
@@ -5106,6 +5141,41 @@
       "company_norm": "internship mela",
       "title_norm": "web developer internship",
       "sent_at": "2026-12-30T12:12:16.884944+00:00"
+    },
+    "c8d5811685dee8f83677ed46": {
+      "company_norm": "apixtec",
+      "title_norm": "full stack development",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "170c66803191e534425b0e2d": {
+      "company_norm": "creasophere sigma value",
+      "title_norm": "trainee full stack developer",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "2ed12d6ea4aa95b4f1ffcf9b": {
+      "company_norm": "plum",
+      "title_norm": "sde intern backend ai engineering",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "3f1b8adb81fee0fbbeb98511": {
+      "company_norm": "zeepty",
+      "title_norm": "engineer",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "f0ea5e3151fdf7999eae5e83": {
+      "company_norm": "neuroscale ai",
+      "title_norm": "founding engineer",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "46781a2b725b3a0b207a0126": {
+      "company_norm": "vforever",
+      "title_norm": "mern stack engineer internship",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "72c07488c5069e1d4f42df5e": {
+      "company_norm": "quick alert ai",
+      "title_norm": "full stack development internship in mumbai",
+      "sent_at": "2026-12-31T03:16:13.623659+00:00"
     }
   }
 }
