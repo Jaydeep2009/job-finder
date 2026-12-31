@@ -2590,10 +2590,25 @@
       "company": "Quick Alert Ai",
       "sent_at": "2026-12-31T03:16:13.623659+00:00"
     },
-    "https://in.linkedin.com/jobs/view/ai-engineer-intern-at-lamaxai-technologies-4504423737": {
-      "title": "AI Engineer Intern",
-      "company": "LamaxAI Technologies",
-      "sent_at": "2026-12-31T09:45:26.195394+00:00"
+    "https://internshala.com/internship/detail/work-from-home-campus-ambassador--ai-image-collection-project-maharashtra-internship-at-consultbae1798701574": {
+      "title": "Campus Ambassador \u2013 AI Image Collection Project (Maharashtra)",
+      "company": "ConsultBae",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-campus-ambassador--karnataka-internship-at-consultbae1798701513": {
+      "title": "Campus Ambassador \u2013 (Karnataka)",
+      "company": "ConsultBae",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "https://internshala.com/internship/detail/work-from-home-campus-ambassador--kerala-internship-at-consultbae1798701630": {
+      "title": "Campus Ambassador \u2013 (Kerala)",
+      "company": "ConsultBae",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/game-developer-intern-at-krunalkumar-shah-4505738351": {
+      "title": "Game Developer Intern",
+      "company": "Krunalkumar Shah",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
     }
   },
   "seen_fingerprints": {
@@ -5182,10 +5197,25 @@
       "title_norm": "full stack development internship in mumbai",
       "sent_at": "2026-12-31T03:16:13.623659+00:00"
     },
-    "d81a89f7359b8476fc47c8ea": {
-      "company_norm": "lamaxai",
-      "title_norm": "ai engineer intern",
-      "sent_at": "2026-12-31T09:45:26.195394+00:00"
+    "e603d9d56a67e72191a095e2": {
+      "company_norm": "consultbae",
+      "title_norm": "campus ambassador ai image collection project maharashtra",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "6105b1e13abae2ed14f8709d": {
+      "company_norm": "consultbae",
+      "title_norm": "campus ambassador karnataka",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "5277c10154606d53963108b5": {
+      "company_norm": "consultbae",
+      "title_norm": "campus ambassador kerala",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "ebd4991f551b53bbc902ba90": {
+      "company_norm": "krunalkumar shah",
+      "title_norm": "game developer intern",
+      "sent_at": "2026-12-31T12:16:42.374875+00:00"
     }
   }
 }
