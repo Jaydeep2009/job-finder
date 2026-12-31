@@ -2589,6 +2589,11 @@
       "title": "Full Stack Development Internship in Mumbai",
       "company": "Quick Alert Ai",
       "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/ai-engineer-intern-at-lamaxai-technologies-4504423737": {
+      "title": "AI Engineer Intern",
+      "company": "LamaxAI Technologies",
+      "sent_at": "2026-12-31T09:45:26.195394+00:00"
     }
   },
   "seen_fingerprints": {
@@ -5176,6 +5181,11 @@
       "company_norm": "quick alert ai",
       "title_norm": "full stack development internship in mumbai",
       "sent_at": "2026-12-31T03:16:13.623659+00:00"
+    },
+    "d81a89f7359b8476fc47c8ea": {
+      "company_norm": "lamaxai",
+      "title_norm": "ai engineer intern",
+      "sent_at": "2026-12-31T09:45:26.195394+00:00"
     }
   }
 }
