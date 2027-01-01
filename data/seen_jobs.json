@@ -2609,6 +2609,11 @@
       "title": "Game Developer Intern",
       "company": "Krunalkumar Shah",
       "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/intern-software-developer-at-philips-4506725283": {
+      "title": "Intern -  Software developer",
+      "company": "Philips",
+      "sent_at": "2027-01-01T03:16:17.492447+00:00"
     }
   },
   "seen_fingerprints": {
@@ -5216,6 +5221,11 @@
       "company_norm": "krunalkumar shah",
       "title_norm": "game developer intern",
       "sent_at": "2026-12-31T12:16:42.374875+00:00"
+    },
+    "bfa097277a534c8b93af2442": {
+      "company_norm": "philips",
+      "title_norm": "intern developer",
+      "sent_at": "2027-01-01T03:16:17.492447+00:00"
     }
   }
 }
