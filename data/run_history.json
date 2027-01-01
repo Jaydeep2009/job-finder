@@ -3,17 +3,17 @@
     {
       "event": "schedule",
       "date_ist": "2027-01-01",
-      "timestamp_ist": "2027-01-01T15:35:39.360999+05:30",
-      "raw_scraped": 17409,
-      "unseen_after_dedup": 9228,
-      "pre_eligible": 159,
+      "timestamp_ist": "2027-01-01T18:05:16.444137+05:30",
+      "raw_scraped": 17295,
+      "unseen_after_dedup": 9199,
+      "pre_eligible": 162,
       "final_sent": 0,
       "high_conf_80_plus": 0,
       "targets_met": false,
       "waves_run": 11,
       "sources_count": 12,
-      "duration_seconds": 9034.4,
-      "duration_str": "150m 34s"
+      "duration_seconds": 8954.0,
+      "duration_str": "149m 14s"
     },
     {
       "event": "workflow_dispatch",
