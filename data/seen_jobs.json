@@ -2614,6 +2614,11 @@
       "title": "Intern -  Software developer",
       "company": "Philips",
       "sent_at": "2027-01-01T03:16:17.492447+00:00"
+    },
+    "https://unstop.com/internships/gen-ai-developer-internship-opal-code-1911414": {
+      "title": "Gen AI Developer Internship",
+      "company": "Opal Code",
+      "sent_at": "2027-01-02T12:03:09.103442+00:00"
     }
   },
   "seen_fingerprints": {
@@ -5226,6 +5231,11 @@
       "company_norm": "philips",
       "title_norm": "intern developer",
       "sent_at": "2027-01-01T03:16:17.492447+00:00"
+    },
+    "ab30320d98e0f2c232d7fb8d": {
+      "company_norm": "opal code",
+      "title_norm": "gen ai developer internship",
+      "sent_at": "2027-01-02T12:03:09.103442+00:00"
     }
   }
 }
